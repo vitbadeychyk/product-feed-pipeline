@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-11-30 22:52">
+<yml_catalog date="2026-12-02 14:41">
   <offers>
     <offer id="04-025B-DESK" available="false">
       <price>4200</price>
@@ -991,10 +991,10 @@
       <price_old>10400</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="26716" available="false">
-      <price>12500</price>
-      <price_old>16250</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="26716" available="true">
+      <price>13900</price>
+      <price_old>18070</price_old>
+      <availability>in_stock</availability>
     </offer>
     <offer id="26718" available="false">
       <price>15000</price>
@@ -12316,10 +12316,10 @@
       <price_old>22620</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="M 6062EBLR-3" available="true">
+    <offer id="M 6062EBLR-3" available="false">
       <price>15900</price>
       <price_old>20670</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="M 6062EBLR-4" available="false">
       <price>15600</price>
@@ -16331,10 +16331,10 @@
       <price_old>19370</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="M 6287EBLR-4(24V)" available="true">
+    <offer id="M 6287EBLR-4(24V)" available="false">
       <price>15100</price>
       <price_old>19630</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="M 6287EBLR-8(24V)" available="false">
       <price>14900</price>
@@ -16431,10 +16431,10 @@
       <price_old>1950</price_old>
       <availability>in_stock</availability>
     </offer>
-    <offer id="M 6290-GEAR BOX" available="true">
+    <offer id="M 6290-GEAR BOX" available="false">
       <price>1500</price>
       <price_old>1950</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="M 6290-ST GEAR" available="true">
       <price>1200</price>
@@ -17386,10 +17386,10 @@
       <price_old>None</price_old>
       <availability>in_stock</availability>
     </offer>
-    <offer id="M 6315EBLR-6(24V)" available="true">
+    <offer id="M 6315EBLR-6(24V)" available="false">
       <price>23839.0</price>
       <price_old>None</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="M 6315EBLRS-11(24V)" available="true">
       <price>26303.0</price>
@@ -23831,10 +23831,10 @@
       <price_old>6110</price_old>
       <availability>in_stock</availability>
     </offer>
-    <offer id="N 2071-34-1" available="true">
+    <offer id="N 2071-34-1" available="false">
       <price>4700</price>
       <price_old>6110</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="N 2071-34-7" available="false">
       <price>4700</price>
@@ -24227,158 +24227,158 @@
       <availability>in_stock</availability>
     </offer>
     <offer id="S50" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S51" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S52" available="true">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="S53" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S54" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S55" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S56" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S57" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S58" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="S59" available="true">
-      <price>4999</price>
-      <price_old>6599</price_old>
-      <availability>in_stock</availability>
+    <offer id="S59" available="false">
+      <price>5490</price>
+      <price_old>7500</price_old>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="S60" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S61" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S62" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S63" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="S64" available="true">
-      <price>4999</price>
-      <price_old>6599</price_old>
-      <availability>in_stock</availability>
+    <offer id="S64" available="false">
+      <price>5490</price>
+      <price_old>7500</price_old>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="S65" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S66" available="true">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="S67" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S68" available="true">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="S69" available="true">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="S71" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S72" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S73" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S74" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S75" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S76" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S77" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S78" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="S79" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="S80" available="true">
-      <price>4999</price>
-      <price_old>6599</price_old>
-      <availability>in_stock</availability>
+    <offer id="S80" available="false">
+      <price>5490</price>
+      <price_old>7500</price_old>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="S81" available="false">
-      <price>4999</price>
-      <price_old>6599</price_old>
+      <price>5490</price>
+      <price_old>7500</price_old>
       <availability>out_of_stock</availability>
     </offer>
     <offer id="SMALL-STAR-G-AT200L" available="true">
