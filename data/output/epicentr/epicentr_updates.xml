@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-02 14:41">
+<yml_catalog date="2026-12-03 13:57">
   <offers>
     <offer id="04-025B-DESK" available="false">
       <price>4200</price>
@@ -2851,10 +2851,10 @@
       <price_old>2340</price_old>
       <availability>in_stock</availability>
     </offer>
-    <offer id="CHARGER-1500W" available="true">
+    <offer id="CHARGER-1500W" available="false">
       <price>1600</price>
       <price_old>2080</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="CHARGER-800N" available="false">
       <price>1400</price>
@@ -5351,10 +5351,10 @@
       <price_old>4810</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="M 3118-GEAR BOX 15000RPM" available="true">
+    <offer id="M 3118-GEAR BOX 15000RPM" available="false">
       <price>1200</price>
       <price_old>1560</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="M 3147-WHEEL" available="true">
       <price>900</price>
@@ -5881,10 +5881,10 @@
       <price_old>3380</price_old>
       <availability>in_stock</availability>
     </offer>
-    <offer id="M 4019-2" available="true">
+    <offer id="M 4019-2" available="false">
       <price>2600</price>
       <price_old>3380</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="M 4019-3" available="false">
       <price>2600</price>
@@ -6187,18 +6187,18 @@
       <availability>in_stock</availability>
     </offer>
     <offer id="M 4140EBLR-1" available="true">
-      <price>14500</price>
-      <price_old>18850</price_old>
+      <price>16500</price>
+      <price_old>21450</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 4140EBLRS-2" available="true">
-      <price>15800</price>
-      <price_old>20540</price_old>
+      <price>18200</price>
+      <price_old>23660</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 4140EBLRS-3" available="true">
-      <price>15800</price>
-      <price_old>20540</price_old>
+      <price>18200</price>
+      <price_old>23660</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 4140EBLRS-4" available="false">
@@ -7461,35 +7461,35 @@
       <price_old>1560</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="M 4795EBLR-1" available="false">
-      <price>13000</price>
-      <price_old>16900</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 4795EBLR-1" available="true">
+      <price>17200</price>
+      <price_old>22360</price_old>
+      <availability>in_stock</availability>
     </offer>
-    <offer id="M 4795EBLR-3" available="false">
-      <price>13000</price>
-      <price_old>16900</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 4795EBLR-3" available="true">
+      <price>17200</price>
+      <price_old>22360</price_old>
+      <availability>in_stock</availability>
     </offer>
-    <offer id="M 4795EBLR-4" available="false">
-      <price>13800</price>
-      <price_old>17940</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 4795EBLR-4" available="true">
+      <price>17200</price>
+      <price_old>22360</price_old>
+      <availability>in_stock</availability>
     </offer>
-    <offer id="M 4795EBLR-5" available="false">
-      <price>13000</price>
-      <price_old>16900</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 4795EBLR-5" available="true">
+      <price>17200</price>
+      <price_old>22360</price_old>
+      <availability>in_stock</availability>
     </offer>
-    <offer id="M 4795EBLR-6" available="false">
-      <price>13000</price>
-      <price_old>16900</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 4795EBLR-6" available="true">
+      <price>17200</price>
+      <price_old>22360</price_old>
+      <availability>in_stock</availability>
     </offer>
-    <offer id="M 4795EBLR-8" available="false">
-      <price>13000</price>
-      <price_old>16900</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 4795EBLR-8" available="true">
+      <price>17200</price>
+      <price_old>22360</price_old>
+      <availability>in_stock</availability>
     </offer>
     <offer id="M 4802EL-1" available="true">
       <price>3400</price>
@@ -8292,18 +8292,18 @@
       <availability>in_stock</availability>
     </offer>
     <offer id="M 4968EBLR-1(24V)" available="true">
-      <price>22500</price>
-      <price_old>29250</price_old>
+      <price>23000</price>
+      <price_old>29900</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 4968EBLR-11(24V)" available="true">
-      <price>22500</price>
-      <price_old>29250</price_old>
+      <price>23000</price>
+      <price_old>29900</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 4968EBLR-2(24V)" available="true">
-      <price>22500</price>
-      <price_old>29250</price_old>
+      <price>23000</price>
+      <price_old>29900</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 4968EBLR-8(24V)" available="false">
@@ -9452,23 +9452,23 @@
       <availability>in_stock</availability>
     </offer>
     <offer id="M 5101EBLR-1" available="true">
-      <price>9400</price>
-      <price_old>12220</price_old>
+      <price>10100</price>
+      <price_old>13130</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 5101EBLR-11" available="true">
-      <price>9400</price>
-      <price_old>12220</price_old>
+      <price>10100</price>
+      <price_old>13130</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 5101EBLR-3" available="true">
-      <price>9400</price>
-      <price_old>12220</price_old>
+      <price>10100</price>
+      <price_old>13130</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 5101EBLR-8" available="true">
-      <price>9400</price>
-      <price_old>12220</price_old>
+      <price>10100</price>
+      <price_old>13130</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 5103-DASHBOARD" available="false">
@@ -12237,8 +12237,8 @@
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6058EBLR-11(24V)" available="true">
-      <price>18000</price>
-      <price_old>23400</price_old>
+      <price>19500</price>
+      <price_old>25350</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6058EBLR-18(24V)" available="false">
@@ -12247,8 +12247,8 @@
       <availability>out_of_stock</availability>
     </offer>
     <offer id="M 6058EBLR-18-5(24V)" available="true">
-      <price>18000</price>
-      <price_old>23400</price_old>
+      <price>19500</price>
+      <price_old>25350</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6058EBLR-4(24V)" available="false">
@@ -12256,10 +12256,10 @@
       <price_old>19760</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="M 6058EBLR-8(24V)" available="false">
-      <price>15200</price>
-      <price_old>19760</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 6058EBLR-8(24V)" available="true">
+      <price>19500</price>
+      <price_old>25350</price_old>
+      <availability>in_stock</availability>
     </offer>
     <offer id="M 6060-EVA WHEEL" available="true">
       <price>1500</price>
@@ -12321,10 +12321,10 @@
       <price_old>20670</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="M 6062EBLR-4" available="false">
-      <price>15600</price>
-      <price_old>20280</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 6062EBLR-4" available="true">
+      <price>19500</price>
+      <price_old>25350</price_old>
+      <availability>in_stock</availability>
     </offer>
     <offer id="M 6063EBLR-3" available="true">
       <price>11100</price>
@@ -13471,15 +13471,15 @@
       <price_old>18980</price_old>
       <availability>in_stock</availability>
     </offer>
-    <offer id="M 6134-11" available="false">
-      <price>2500</price>
-      <price_old>3250</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 6134-11" available="true">
+      <price>3200</price>
+      <price_old>4160</price_old>
+      <availability>in_stock</availability>
     </offer>
-    <offer id="M 6134-13" available="false">
-      <price>2500</price>
-      <price_old>3250</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 6134-13" available="true">
+      <price>3200</price>
+      <price_old>4160</price_old>
+      <availability>in_stock</availability>
     </offer>
     <offer id="M 6134-5" available="false">
       <price>2500</price>
@@ -19426,10 +19426,10 @@
       <price_old>15210</price_old>
       <availability>in_stock</availability>
     </offer>
-    <offer id="M 6478EL-5" available="true">
+    <offer id="M 6478EL-5" available="false">
       <price>11700</price>
       <price_old>15210</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="M 6480-BLUETOOTH" available="true">
       <price>1200</price>
@@ -19996,10 +19996,10 @@
       <price_old>5330</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="M 904-8" available="true">
+    <offer id="M 904-8" available="false">
       <price>4200</price>
       <price_old>5460</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="MA07E-2-3" available="false">
       <price>28300</price>
@@ -20181,10 +20181,10 @@
       <price_old>4030</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="MB 16021-1" available="true">
+    <offer id="MB 16021-1" available="false">
       <price>3500</price>
       <price_old>4550</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="MB 16022-1" available="false">
       <price>4100</price>
@@ -21746,10 +21746,10 @@
       <price_old>17420</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="ME 1183 Dark Chocolate" available="true">
+    <offer id="ME 1183 Dark Chocolate" available="false">
       <price>15446.0</price>
       <price_old>None</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="ME 1183 Grape Pink" available="false">
       <price>13200</price>
@@ -24961,10 +24961,10 @@
       <price_old>7800</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="WM19003-4" available="true">
+    <offer id="WM19003-4" available="false">
       <price>2800</price>
       <price_old>3640</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="WM19003-8" available="false">
       <price>2800</price>

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-02 14:41">
+<yml_catalog date="2026-12-03 13:57">
   <offers>
     <offer id="06-025R-BOX" available="true">
       <price>4500</price>
@@ -4088,10 +4088,10 @@
       <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
-    <offer id="CHARGER-1500W" available="true">
+    <offer id="CHARGER-1500W" available="false">
       <price>1600</price>
       <price_old>2080</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
       <category code="7153">Запчастини для електротранспорту</category>
       <attribute_set code="7153">Запчастини для електротранспорту</attribute_set>
       <name lang="ua">Зарядний пристрій CHARGER-1500W</name>
@@ -8973,10 +8973,10 @@
       <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
-    <offer id="M 3118-GEAR BOX 15000RPM" available="true">
+    <offer id="M 3118-GEAR BOX 15000RPM" available="false">
       <price>1200</price>
       <price_old>1560</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
       <category code="7153">Запчастини для електротранспорту</category>
       <attribute_set code="7153">Запчастини для електротранспорту</attribute_set>
       <name lang="ua">Редуктор у зборі з мотором M 3118-GEAR BOX 15000RPM</name>
@@ -9622,10 +9622,10 @@
       <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
-    <offer id="M 4019-2" available="true">
+    <offer id="M 4019-2" available="false">
       <price>2600</price>
       <price_old>3380</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
       <name lang="ua">Гойдалки садові M 4019-2</name>
       <picture>https://metr-plus.com.ua/img/544105.jpg</picture>
       <picture>https://metr-plus.com.ua/img/291032.jpg</picture>
@@ -10262,8 +10262,8 @@
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
     <offer id="M 4140EBLR-1" available="true">
-      <price>14500</price>
-      <price_old>18850</price_old>
+      <price>16500</price>
+      <price_old>21450</price_old>
       <availability>in_stock</availability>
       <category code="854">Дитячі електромобілі</category>
       <attribute_set code="854">Дитячі електромобілі</attribute_set>
@@ -10285,8 +10285,8 @@
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
     <offer id="M 4140EBLRS-2" available="true">
-      <price>15800</price>
-      <price_old>20540</price_old>
+      <price>18200</price>
+      <price_old>23660</price_old>
       <availability>in_stock</availability>
       <category code="854">Дитячі електромобілі</category>
       <attribute_set code="854">Дитячі електромобілі</attribute_set>
@@ -10309,8 +10309,8 @@
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
     <offer id="M 4140EBLRS-3" available="true">
-      <price>15800</price>
-      <price_old>20540</price_old>
+      <price>18200</price>
+      <price_old>23660</price_old>
       <availability>in_stock</availability>
       <category code="854">Дитячі електромобілі</category>
       <attribute_set code="854">Дитячі електромобілі</attribute_set>
@@ -12475,6 +12475,139 @@
       <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
+    <offer id="M 4795EBLR-1" available="true">
+      <price>17200</price>
+      <price_old>22360</price_old>
+      <availability>in_stock</availability>
+      <category code="854">Дитячі електромобілі</category>
+      <attribute_set code="854">Дитячі електромобілі</attribute_set>
+      <name lang="ua">Квадроцикл M 4795EBLR-1</name>
+      <picture>https://metr-plus.com.ua/img/713063.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713061.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713058.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713060.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713057.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713055.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713059.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713056.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713062.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713064.jpg</picture>
+      <description lang="ua">2,4G, 1аккум12v14AH, 4мотори 45W, шкіра, муз, світло, EVA, TF, MP3, USB, білий</description>
+      <vendor code="dae6c4a025884c8884514e25385fb2ec">Bambi Racer</vendor>
+      <country_of_origin code="chn">Китай</country_of_origin>
+      <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+      <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+    </offer>
+    <offer id="M 4795EBLR-3" available="true">
+      <price>17200</price>
+      <price_old>22360</price_old>
+      <availability>in_stock</availability>
+      <category code="854">Дитячі електромобілі</category>
+      <attribute_set code="854">Дитячі електромобілі</attribute_set>
+      <name lang="ua">Квадроцикл M 4795EBLR-3</name>
+      <picture>https://metr-plus.com.ua/img/712698.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712968.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712967.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712970.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712965.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712972.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712971.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712966.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712969.jpg</picture>
+      <description lang="ua">2,4G, 1аккум12v14AH, 4мотори45W,шкіра,муз,світло,EVA,TF,MP3,USB, червоний</description>
+      <vendor code="dae6c4a025884c8884514e25385fb2ec">Bambi Racer</vendor>
+      <country_of_origin code="chn">Китай</country_of_origin>
+      <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+      <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+    </offer>
+    <offer id="M 4795EBLR-4" available="true">
+      <price>17200</price>
+      <price_old>22360</price_old>
+      <availability>in_stock</availability>
+      <category code="854">Дитячі електромобілі</category>
+      <attribute_set code="854">Дитячі електромобілі</attribute_set>
+      <name lang="ua">Квадроцикл M 4795EBLR-4</name>
+      <picture>https://metr-plus.com.ua/img/712852.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712978.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712976.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712977.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712981.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712980.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712974.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712975.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712979.jpg</picture>
+      <description lang="ua">2,4G,1аккум12v14AH,4мотора45W,шкіра,муз,світло,EVA,TF,MP3,USB, синій</description>
+      <vendor code="dae6c4a025884c8884514e25385fb2ec">Bambi Racer</vendor>
+      <country_of_origin code="chn">Китай</country_of_origin>
+      <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+      <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+    </offer>
+    <offer id="M 4795EBLR-5" available="true">
+      <price>17200</price>
+      <price_old>22360</price_old>
+      <availability>in_stock</availability>
+      <category code="854">Дитячі електромобілі</category>
+      <attribute_set code="854">Дитячі електромобілі</attribute_set>
+      <name lang="ua">Квадроцикл M 4795EBLR-5</name>
+      <picture>https://metr-plus.com.ua/img/712853.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713042.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713038.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713043.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713039.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713036.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713040.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713037.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713041.jpg</picture>
+      <description lang="ua">2,4G,1аккум12v14AH,4мотора45W,шкіра,муз,світло,EVA,TF,MP3,USB, зелений</description>
+      <vendor code="dae6c4a025884c8884514e25385fb2ec">Bambi Racer</vendor>
+      <country_of_origin code="chn">Китай</country_of_origin>
+      <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+      <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+    </offer>
+    <offer id="M 4795EBLR-6" available="true">
+      <price>17200</price>
+      <price_old>22360</price_old>
+      <availability>in_stock</availability>
+      <category code="854">Дитячі електромобілі</category>
+      <attribute_set code="854">Дитячі електромобілі</attribute_set>
+      <name lang="ua">Квадроцикл M 4795EBLR-6</name>
+      <picture>https://metr-plus.com.ua/img/712854.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712988.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712986.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713027.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712984.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712983.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/712987.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713026.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713025.jpg</picture>
+      <description lang="ua">2,4G,1аккум12v14AH,4мотора45W,шкіра,муз,світло,EVA,TF,MP3,USB, жовтий</description>
+      <vendor code="dae6c4a025884c8884514e25385fb2ec">Bambi Racer</vendor>
+      <country_of_origin code="chn">Китай</country_of_origin>
+      <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+      <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+    </offer>
+    <offer id="M 4795EBLR-8" available="true">
+      <price>17200</price>
+      <price_old>22360</price_old>
+      <availability>in_stock</availability>
+      <category code="854">Дитячі електромобілі</category>
+      <attribute_set code="854">Дитячі електромобілі</attribute_set>
+      <name lang="ua">Квадроцикл M 4795EBLR-8</name>
+      <picture>https://metr-plus.com.ua/img/712855.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713033.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713030.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713031.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713034.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713035.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713029.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713028.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/713032.jpg</picture>
+      <description lang="ua">2,4G,1аккум12v14AH,4мотора45W,шкіра,муз,світло,EVA,TF,MP3,USB,рожевий</description>
+      <vendor code="dae6c4a025884c8884514e25385fb2ec">Bambi Racer</vendor>
+      <country_of_origin code="chn">Китай</country_of_origin>
+      <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+      <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+    </offer>
     <offer id="M 4802EL-1" available="true">
       <price>3400</price>
       <price_old>4420</price_old>
@@ -13670,8 +13803,8 @@
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
     <offer id="M 4968EBLR-1(24V)" available="true">
-      <price>22500</price>
-      <price_old>29250</price_old>
+      <price>23000</price>
+      <price_old>29900</price_old>
       <availability>in_stock</availability>
       <category code="854">Дитячі електромобілі</category>
       <attribute_set code="854">Дитячі електромобілі</attribute_set>
@@ -13694,8 +13827,8 @@
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
     <offer id="M 4968EBLR-11(24V)" available="true">
-      <price>22500</price>
-      <price_old>29250</price_old>
+      <price>23000</price>
+      <price_old>29900</price_old>
       <availability>in_stock</availability>
       <category code="854">Дитячі електромобілі</category>
       <attribute_set code="854">Дитячі електромобілі</attribute_set>
@@ -13718,8 +13851,8 @@
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
     <offer id="M 4968EBLR-2(24V)" available="true">
-      <price>22500</price>
-      <price_old>29250</price_old>
+      <price>23000</price>
+      <price_old>29900</price_old>
       <availability>in_stock</availability>
       <category code="854">Дитячі електромобілі</category>
       <attribute_set code="854">Дитячі електромобілі</attribute_set>
@@ -16297,8 +16430,8 @@
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
     <offer id="M 5101EBLR-1" available="true">
-      <price>9400</price>
-      <price_old>12220</price_old>
+      <price>10100</price>
+      <price_old>13130</price_old>
       <availability>in_stock</availability>
       <category code="854">Дитячі електромобілі</category>
       <attribute_set code="854">Дитячі електромобілі</attribute_set>
@@ -16321,8 +16454,8 @@
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
     <offer id="M 5101EBLR-11" available="true">
-      <price>9400</price>
-      <price_old>12220</price_old>
+      <price>10100</price>
+      <price_old>13130</price_old>
       <availability>in_stock</availability>
       <category code="854">Дитячі електромобілі</category>
       <attribute_set code="854">Дитячі електромобілі</attribute_set>
@@ -16345,8 +16478,8 @@
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
     <offer id="M 5101EBLR-3" available="true">
-      <price>9400</price>
-      <price_old>12220</price_old>
+      <price>10100</price>
+      <price_old>13130</price_old>
       <availability>in_stock</availability>
       <category code="854">Дитячі електромобілі</category>
       <attribute_set code="854">Дитячі електромобілі</attribute_set>
@@ -16369,8 +16502,8 @@
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
     <offer id="M 5101EBLR-8" available="true">
-      <price>9400</price>
-      <price_old>12220</price_old>
+      <price>10100</price>
+      <price_old>13130</price_old>
       <availability>in_stock</availability>
       <category code="854">Дитячі електромобілі</category>
       <attribute_set code="854">Дитячі електромобілі</attribute_set>
@@ -20902,8 +21035,8 @@
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
     <offer id="M 6058EBLR-11(24V)" available="true">
-      <price>18000</price>
-      <price_old>23400</price_old>
+      <price>19500</price>
+      <price_old>25350</price_old>
       <availability>in_stock</availability>
       <category code="854">Дитячі електромобілі</category>
       <attribute_set code="854">Дитячі електромобілі</attribute_set>
@@ -20924,8 +21057,8 @@
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
     <offer id="M 6058EBLR-18-5(24V)" available="true">
-      <price>18000</price>
-      <price_old>23400</price_old>
+      <price>19500</price>
+      <price_old>25350</price_old>
       <availability>in_stock</availability>
       <category code="854">Дитячі електромобілі</category>
       <attribute_set code="854">Дитячі електромобілі</attribute_set>
@@ -20940,6 +21073,28 @@
       <picture>https://metr-plus.com.ua/img/980315.jpg</picture>
       <picture>https://metr-plus.com.ua/img/980316.jpg</picture>
       <description lang="ua">&lt;p&gt;Двомісний дитячий баггі M 6058EBLR-18-5(24V) зелений камуфляж – це чудове придбання для будь-якого малюка, він дарує дітям можливість самостійно керувати машиною, слухати музику та відчувати себе справжнім гонщиком. Дитячий електромобіль M 6058EBLR-18-5(24V) працює від якісного та надійного акумулятора, що забезпечує тривале катання без частої підзарядки. Це особливо зручно для тривалих прогулянок у парку або на дачі, коли дитина не захоче розлучатися зі своїм транспортом. Дитячий електромобіль M 6058EBLR-18-5(24V) має два способи керування, дитина може керувати машиною сама, а також авто з магазину дисней.com.ua можна контролювати за допомогою пульта дистанційного керування.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Характеристики дитячого електромобіля M 6058 EBLR-18-5 (24V) :&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Чотири мотори 4х90W / 24V&lt;/li&gt;&lt;li&gt;Акумулятор 24V/7AH&lt;/li&gt;&lt;li&gt;Індикатор заряду батареї&lt;/li&gt;&lt;li&gt;Двомісне шкіряне сидіння&lt;/li&gt;&lt;li&gt;Двері відчиняються&lt;/li&gt;&lt;li&gt;М&amp;#x27;які колеса EVA&lt;/li&gt;&lt;li&gt;Заряджання 24V/1000mA, індикатор заряджання&lt;/li&gt;&lt;li&gt;Старт - кнопка, педаль газу&lt;/li&gt;&lt;li&gt;Плавний старт у звичайному режимі&lt;/li&gt;&lt;li&gt;Кількість швидкостей: в машині – 2 шт., на пульті – 3 шт.&lt;/li&gt;&lt;li&gt;Максимальна швидкість – до 7 км/год&lt;/li&gt;&lt;li&gt;Рух вперед-назад&lt;/li&gt;&lt;li&gt;Світлові та звукові ефекти, світяться фари&lt;/li&gt;&lt;li&gt;Музика, звук при старті, регулятор гучності&lt;/li&gt;&lt;li&gt;Додаткові кнопки на панелі, MP3+USB, FM-радіо, BLUETOOTH&lt;/li&gt;&lt;li&gt;Ремені безпеки&lt;/li&gt;&lt;li&gt;Максимальне навантаження – до 60 кг&lt;/li&gt;&lt;li&gt;Матеріал корпусу: міцний пластик&lt;/li&gt;&lt;li&gt;Пульт дистанційного керування 2,4G BLUETOOTH&lt;/li&gt;&lt;/ul&gt;</description>
+      <vendor code="dae6c4a025884c8884514e25385fb2ec">Bambi Racer</vendor>
+      <country_of_origin code="chn">Китай</country_of_origin>
+      <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+      <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+    </offer>
+    <offer id="M 6058EBLR-8(24V)" available="true">
+      <price>19500</price>
+      <price_old>25350</price_old>
+      <availability>in_stock</availability>
+      <category code="854">Дитячі електромобілі</category>
+      <attribute_set code="854">Дитячі електромобілі</attribute_set>
+      <name lang="ua">Джип M 6058EBLR-8(24V)</name>
+      <picture>https://metr-plus.com.ua/img/1039451.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/1043130.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/1043134.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/1043131.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/1043132.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/1043136.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/1043133.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/1043135.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/1043137.jpg</picture>
+      <description lang="ua">&lt;p&gt;Від 3 років Баггі з пультом управління Bambi M 6058EBLR виконаний в оригінальному дизайні та обладнаний 2 шкіряними сидіннями з 3-х точковими ременями безпеки. Електромобіль обладнаний 4 двигунами по 90W та акумулятором 24V/7Ah. Передбачена можливість підключення Bluetooth, а також є MP3, AUX, FM, USB. Світло передніх фар та прожекторів, а також приємні мелодії порадують дитину під час їзди. Пульт дистанційного керування з можливістю перемикання швидкостей входить до комплекту. У нашому магазині Ви можете купити баггі Bambi M 6058EBLR і урізноманітнити дозвілля своєї дитини.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Характеристики баггі з пультом управління Bambi M 6058EBLR:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Дитячий електромобіль призначений для дітей віком від 3 років.&lt;/li&gt;&lt;li&gt;Наводиться в рух як самою дитиною за допомогою кнопки і педалі, так і за допомогою пульта дистанційного керування 2,4G.&lt;/li&gt;&lt;li&gt;При старті чути відповідний звук, а також можливі &amp;quot;повільний старт&amp;quot; та &amp;quot;повільний стоп&amp;quot;.&lt;/li&gt;&lt;li&gt;Управління дитиною здійснюється за допомогою керма з сигналом.&lt;/li&gt;&lt;li&gt;Сигнал працює від 2хАА батарейок (в комплект не входять).&lt;/li&gt;&lt;li&gt;Електромобіль має 2 шкіряних сидінь з 3 точковими ременями безпеки.&lt;/li&gt;&lt;li&gt;Ширина посадкового місця: 2х24 см.&lt;/li&gt;&lt;li&gt;Передні фари та верхні прожектори світяться.&lt;/li&gt;&lt;li&gt;Прожектори працюють від 2хАА батарейок (в комплект не входять).&lt;/li&gt;&lt;li&gt;Предбачена кнопка увімкнення/вимкнення світла.&lt;/li&gt;&lt;li&gt;Приємна музика додасть їзді різноманітності.&lt;/li&gt;&lt;li&gt;Предбачено регулювання гучності.&lt;/li&gt;&lt;li&gt;Можливо підключення Bluetooth, а також є MP3, AUX, FM, USB.&lt;/li&gt;&lt;li&gt;4 колеса виконані з Eva-матеріалу.&lt;/li&gt;&lt;li&gt;Предбачено задні амортизатори з регулюванням жорсткості.&lt;/li&gt;&lt;li&gt;Має 2 швидкості руху в машині та 3 швидкості на пульті.&lt;/li&gt;&lt;li&gt;Швидкість руху: до 7 км/год.&lt;/li&gt;&lt;li&gt;Рух вперед/назад перемикається кнопкою.&lt;/li&gt;&lt;li&gt;Потужність двигуна: 4х24V/RPM14500/90W.&lt;/li&gt;&lt;li&gt;Акумулятор: 1х24V/7Ah.&lt;/li&gt;&lt;li&gt;Предбачено індикатор заряду батареї.&lt;/li&gt;&lt;li&gt;Розміри електромобіля (ДхШхВ) : 124х75х87 см.&lt;/li&gt;&lt;li&gt;Відстань від сидіння до педалі: 40 см.&lt;/li&gt;&lt;li&gt;Діаметр колеса: 32 см.&lt;/li&gt;&lt;li&gt;Діаметр диску: 23,5 см.&lt;/li&gt;&lt;li&gt;Вага електромобіля: 26,7 кг.&lt;/li&gt;&lt;li&gt;Розмір упаковки: 99х73,5х40,5 см.&lt;/li&gt;&lt;li&gt;Вага в упаковці: 30,4 кг.&lt;/li&gt;&lt;li&gt;Максимальне навантаження: 59 кг.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Bambi - провідна торгова марка, що випускає товари для Ваших малюків, використовує ергономічні рішення у поєднанні з сучасним дизайном та цікавою кольоровою гамою. Основні виробничі потужності компанії знаходяться в Китаї, а вся продукція виробляється згідно з європейськими стандартами якості.&lt;/p&gt;</description>
       <vendor code="dae6c4a025884c8884514e25385fb2ec">Bambi Racer</vendor>
       <country_of_origin code="chn">Китай</country_of_origin>
       <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
@@ -21058,6 +21213,30 @@
       <picture>https://metr-plus.com.ua/img/976722.jpg</picture>
       <picture>https://metr-plus.com.ua/img/976723.jpg</picture>
       <picture>https://metr-plus.com.ua/img/976724.jpg</picture>
+      <description lang="ua">&lt;p&gt;Від 3 років Дитячий електромобіль з пультом керування Bambi M 6062EBLR нагадує модель справжнього вантажного автомобіля. Він обладнаний шкіряним сидінням із 2-х точковими ременями безпеки. Передбачена можливість підключення Bluetooth, а також є MP3, SD-роз&amp;#x27;єм зі слотом та карткою пам&amp;#x27;яті, USB-роз&amp;#x27;єм. Світло передніх фар, а також музика та звук сигналу розважать дитину під час їзди. Пульт дистанційного керування з можливістю перемикання швидкостей входить до комплекту. У нашому магазині Ви можете купити електромобіль M 6062EBLR і урізноманітнити дозвілля своєї дитини.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Характеристики дитячого електромобіля з пультом керування BambiM 6062EBLR:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Дитячий електромобіль виконаний у вигляді вантажівки.&lt;/li&gt;&lt;li&gt;Призначений для дітей від 3 років.&lt;/li&gt;&lt;li&gt;Наводиться в рух як самою дитиною шляхом натискання кнопки &amp;quot;Старт&amp;quot; з відповідним звуком роботи мотора, так і за допомогою пульта дистанційного керування 2,4G.&lt;/li&gt;&lt;li&gt;Електромобіль має 1 посадкове місце з шкіряним сидінням.&lt;/li&gt;&lt;li&gt;Посадкове місце обладнане 2-х точковими ременями безпеки.&lt;/li&gt;&lt;li&gt;Передні фари світяться .&lt;/li&gt;&lt;li&gt;Предбачена кнопка увімкнення/вимкнення світла.&lt;/li&gt;&lt;li&gt;Двері електромобіля відчиняються в сторони.&lt;/li&gt;&lt;li&gt;Музика і сигнал на кермі додадуть їзді різноманітності.&lt;/li&gt;&lt;li&gt;Предбачено регулювання гучності.&lt;/li&gt;&lt;li&gt;Можливе підключення Bluetooth, а також є MP3, SD-роз&amp;#x27;єм зі слотом та картою пам&amp;#x27;яті, USB-роз&amp;#x27;єм.&lt;/li&gt;&lt;li&gt;4 колеса виконані з Eva-матеріалу.&lt;/li&gt;&lt;li&gt;Предбачені передні та задні амортизатори.&lt;/li&gt;&lt;li&gt;Має 2 швидкості руху в машині та 1 швидкість руху на пульті.&lt;/li&gt;&lt;li&gt;Швидкості перемикаються тумблером.&lt;/li&gt;&lt;li&gt;Рух вперед/назад перемикається важілем.&lt;/li&gt;&lt;li&gt;Швидкість руху: 2-5 км/год.&lt;/li&gt;&lt;li&gt;Потужність двигуна: 4х12V/35W/RPM13000.&lt;/li&gt;&lt;li&gt;Акумулятор: 2х12V/7Ah.&lt;/li&gt;&lt;li&gt;Передбачено індикатор заряду батареї.&lt;/li&gt;&lt;li&gt;Час заряджання: 8-12 годин.&lt;/li&gt;&lt;li&gt;Розмір електромобіля (ДхШхВ): 120х63х103 см.&lt;/li&gt;&lt;li&gt;Ширина електромобіля по дзеркалах: 69 см.&lt;/li&gt;&lt;li&gt;Діаметр колеса: 24 см.&lt;/li&gt;&lt;li&gt;Діаметр диска: 16 см.&lt;/li&gt;&lt;li&gt;Вага: 26 кг.&lt;/li&gt;&lt;li&gt;Розмір упаковки: 129х52х60,5 см.&lt;/li&gt;&lt;li&gt;Вага з упаковкою: 31 кг.&lt;/li&gt;&lt;li&gt;Максимальне навантаження: 40 кг .&lt;/li&gt;&lt;/ul&gt;</description>
+      <vendor code="dae6c4a025884c8884514e25385fb2ec">Bambi Racer</vendor>
+      <country_of_origin code="chn">Китай</country_of_origin>
+      <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+      <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+    </offer>
+    <offer id="M 6062EBLR-4" available="true">
+      <price>19500</price>
+      <price_old>25350</price_old>
+      <availability>in_stock</availability>
+      <category code="854">Дитячі електромобілі</category>
+      <attribute_set code="854">Дитячі електромобілі</attribute_set>
+      <name lang="ua">Вантажівка M 6062EBLR-4</name>
+      <picture>https://metr-plus.com.ua/img/946047.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/976726.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/976727.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/976728.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/976729.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/976730.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/976731.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/976732.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/976733.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/976734.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/976735.jpg</picture>
       <description lang="ua">&lt;p&gt;Від 3 років Дитячий електромобіль з пультом керування Bambi M 6062EBLR нагадує модель справжнього вантажного автомобіля. Він обладнаний шкіряним сидінням із 2-х точковими ременями безпеки. Передбачена можливість підключення Bluetooth, а також є MP3, SD-роз&amp;#x27;єм зі слотом та карткою пам&amp;#x27;яті, USB-роз&amp;#x27;єм. Світло передніх фар, а також музика та звук сигналу розважать дитину під час їзди. Пульт дистанційного керування з можливістю перемикання швидкостей входить до комплекту. У нашому магазині Ви можете купити електромобіль M 6062EBLR і урізноманітнити дозвілля своєї дитини.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Характеристики дитячого електромобіля з пультом керування BambiM 6062EBLR:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Дитячий електромобіль виконаний у вигляді вантажівки.&lt;/li&gt;&lt;li&gt;Призначений для дітей від 3 років.&lt;/li&gt;&lt;li&gt;Наводиться в рух як самою дитиною шляхом натискання кнопки &amp;quot;Старт&amp;quot; з відповідним звуком роботи мотора, так і за допомогою пульта дистанційного керування 2,4G.&lt;/li&gt;&lt;li&gt;Електромобіль має 1 посадкове місце з шкіряним сидінням.&lt;/li&gt;&lt;li&gt;Посадкове місце обладнане 2-х точковими ременями безпеки.&lt;/li&gt;&lt;li&gt;Передні фари світяться .&lt;/li&gt;&lt;li&gt;Предбачена кнопка увімкнення/вимкнення світла.&lt;/li&gt;&lt;li&gt;Двері електромобіля відчиняються в сторони.&lt;/li&gt;&lt;li&gt;Музика і сигнал на кермі додадуть їзді різноманітності.&lt;/li&gt;&lt;li&gt;Предбачено регулювання гучності.&lt;/li&gt;&lt;li&gt;Можливе підключення Bluetooth, а також є MP3, SD-роз&amp;#x27;єм зі слотом та картою пам&amp;#x27;яті, USB-роз&amp;#x27;єм.&lt;/li&gt;&lt;li&gt;4 колеса виконані з Eva-матеріалу.&lt;/li&gt;&lt;li&gt;Предбачені передні та задні амортизатори.&lt;/li&gt;&lt;li&gt;Має 2 швидкості руху в машині та 1 швидкість руху на пульті.&lt;/li&gt;&lt;li&gt;Швидкості перемикаються тумблером.&lt;/li&gt;&lt;li&gt;Рух вперед/назад перемикається важілем.&lt;/li&gt;&lt;li&gt;Швидкість руху: 2-5 км/год.&lt;/li&gt;&lt;li&gt;Потужність двигуна: 4х12V/35W/RPM13000.&lt;/li&gt;&lt;li&gt;Акумулятор: 2х12V/7Ah.&lt;/li&gt;&lt;li&gt;Передбачено індикатор заряду батареї.&lt;/li&gt;&lt;li&gt;Час заряджання: 8-12 годин.&lt;/li&gt;&lt;li&gt;Розмір електромобіля (ДхШхВ): 120х63х103 см.&lt;/li&gt;&lt;li&gt;Ширина електромобіля по дзеркалах: 69 см.&lt;/li&gt;&lt;li&gt;Діаметр колеса: 24 см.&lt;/li&gt;&lt;li&gt;Діаметр диска: 16 см.&lt;/li&gt;&lt;li&gt;Вага: 26 кг.&lt;/li&gt;&lt;li&gt;Розмір упаковки: 129х52х60,5 см.&lt;/li&gt;&lt;li&gt;Вага з упаковкою: 31 кг.&lt;/li&gt;&lt;li&gt;Максимальне навантаження: 40 кг .&lt;/li&gt;&lt;/ul&gt;</description>
       <vendor code="dae6c4a025884c8884514e25385fb2ec">Bambi Racer</vendor>
       <country_of_origin code="chn">Китай</country_of_origin>
@@ -22899,6 +23078,42 @@
       <picture>https://metr-plus.com.ua/img/1044033.jpg</picture>
       <description lang="ua">&lt;p&gt;Дитячий електромобіль M 6133EBLR-3 червоний - стане справжньою радістю для вашої дитини, перетворюючи кожну прогулянку на захоплюючу пригоду, вона створена в стилі справжнього автомобіля Audi e-tron, завдяки чому маленький водій почуватиметься як за кермом справжнього джипа, а фари, що світяться, і акуратні лінії корпусу додають відчуття реалізму і стилю. Дитячий електромобіль M 6133EBLR-3 оснащений чотирма потужними моторами та акумулятором великої ємності, що забезпечує довгі та стабільні поїздки без підзарядки. Магнітола дозволяє включати улюблену музику, створюючи атмосферу справжньої автоподорожі, а комфортне сидіння з м&amp;#x27;яким чохлом та ременем безпеки гарантує зручність та захист навіть на нерівних дорогах. Дитячий машина M 6133EBLR-3 червона обладнаний якісними EVA колесами, які забезпечують плавний та безпечний рух по різних поверхнях, від асфальту до газону, катання на ньому гарантує відмінний настрій, веселі ігри на свіжому повітрі та безліч щасливих моментів, які дитина згадуватиме з радістю.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Характеристики дитячого електромобіля M 6133EBLR-3 :&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Ліцензійна модель зі значком Audi&lt;/li&gt;&lt;li&gt;Чотири двигуни 4х45W / 12V&lt;/li&gt;&lt;li&gt;Якісна батарея 12V/10AH&lt;/li&gt;&lt;li&gt;Індикатор заряду батареї&lt;/li&gt;&lt;li&gt;М&amp;#x27;яке сидіння: екошкіра&lt;/li&gt;&lt;li&gt;Матеріал коліс: EVA&lt;/li&gt;&lt;li&gt;Амортизатори&lt;/li&gt;&lt;li&gt;Двері відчиняються&lt;/li&gt;&lt;li&gt;Час на зарядку 8-12 годин&lt;/li&gt;&lt;li&gt;Зарядний пристрій 12V/1000mA, індикатор заряджання&lt;/li&gt;&lt;li&gt;Старт - кнопка, педаль газу&lt;/li&gt;&lt;li&gt;Плавний старт у звичайному режимі&lt;/li&gt;&lt;li&gt;Кількість швидкостей: в машині – 2 шт., на пульті – 3 шт.&lt;/li&gt;&lt;li&gt;Максимальна швидкість – до 7 км/год&lt;/li&gt;&lt;li&gt;Рух вперед-назад&lt;/li&gt;&lt;li&gt;Світлові та звукові ефекти, світяться фари&lt;/li&gt;&lt;li&gt;Музика, звук при старті, регулятор гучності&lt;/li&gt;&lt;li&gt;Магнітола: MP3, USB, Bluetooth&lt;/li&gt;&lt;li&gt;Ремені безпеки&lt;/li&gt;&lt;li&gt;Пульт дистанційного керування 2,4G Bluetooth (Stop Button)&lt;/li&gt;&lt;li&gt;Корпус виконаний із міцного пластику.&lt;/li&gt;&lt;li&gt;Максимальна вантажопідйомність – до 30 кг&lt;/li&gt;&lt;/ul&gt;</description>
       <vendor code="dae6c4a025884c8884514e25385fb2ec">Bambi Racer</vendor>
+      <country_of_origin code="chn">Китай</country_of_origin>
+      <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+      <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+    </offer>
+    <offer id="M 6134-11" available="true">
+      <price>3200</price>
+      <price_old>4160</price_old>
+      <availability>in_stock</availability>
+      <category code="869">Ходунки</category>
+      <attribute_set code="869">Ходунки</attribute_set>
+      <name lang="ua">Ходунки M 6134-11</name>
+      <picture>https://metr-plus.com.ua/img/947632.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/970777.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/970778.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/970779.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/970780.jpg</picture>
+      <description lang="ua">&lt;p&gt;Від 6 місяців Дитячі ходунки Bambi M 6134 виконані з високоміцного пластику з дотриманням стандартів безпеки. Вони регулюються по висоті в 3-х положеннях, підлаштовуючись під зріст дитини, обладнані зручним м&amp;#x27;яким сидінням, ігровий музичною панеллю, яка при необхідності знімається. Ви можете купити своєму малюкові ходунки Bambi M 6134 і тим самим сприяти фізичному розвитку дитини.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Характеристики дитячих ходунків Bambi M 6134:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Достатньо широка конструкція основи надає ходункам максимальну стійкість.&lt;/li&gt;&lt;li&gt;Дитячі ходунки регулюються по висоті в 3-х положеннях в міру зростання дитини.&lt;/li&gt;&lt;li&gt;М&amp;#x27;яке сидіння має високу спинку.&lt;/li&gt;&lt;li&gt;Музична ігрова панель знімна, розважить дитину рухомими елементами.&lt;/li&gt;&lt;li&gt;Ходунки оснащені 8-ма поворотними коліщатками, які дозволять дитині рухатися в будь-якому напрямку.&lt;/li&gt;&lt;li&gt;2 стопори.&lt;/li&gt;&lt;li&gt;Колеса виготовлені з силікону, що забезпечить безшумну їзду.&lt;/li&gt;&lt;li&gt;Діаметр коліс: 7 см.&lt;/li&gt;&lt;li&gt;Всі частини добре миються, що дозволяє без особливих зусиль завжди утримувати їх у чистоті.&lt;/li&gt;&lt;li&gt;Живлення: 2 батарейки типу АА (в комплект не входять).&lt;/li&gt;&lt;li&gt;Розміри ходунків (ДхШхВ): 68х56х52-56 см.&lt;/li&gt;&lt;li&gt;Висота від підлоги до столика: 40-44 см.&lt;/li&gt;&lt;li&gt;Висота від підлоги до сидіння: 30-35 см.&lt;/li&gt;&lt;li&gt;Висота від підлоги до спинки: 52-56 см.&lt;/li&gt;&lt;li&gt;Вага: 3,42 кг.&lt;/li&gt;&lt;li&gt;Розмір в упаковці: 71х13х63 см.&lt;/li&gt;&lt;li&gt;Вага в упаковці: 4,55 кг.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Bambi - провідна торгова марка, що випускає товари для Ваших малюків, використовує ергономічні рішення у поєднанні з сучасним дизайном та цікавою кольоровою гамою. Основні виробничі потужності компанії знаходяться в Китаї, а вся продукція виробляється згідно з європейськими стандартами якості.&lt;/p&gt;</description>
+      <vendor code="6f6hnf3rwxfrdrmq">Bambi</vendor>
+      <country_of_origin code="chn">Китай</country_of_origin>
+      <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
+      <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
+    </offer>
+    <offer id="M 6134-13" available="true">
+      <price>3200</price>
+      <price_old>4160</price_old>
+      <availability>in_stock</availability>
+      <category code="869">Ходунки</category>
+      <attribute_set code="869">Ходунки</attribute_set>
+      <name lang="ua">Ходунки M 6134-13</name>
+      <picture>https://metr-plus.com.ua/img/947633.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/970773.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/970774.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/970775.jpg</picture>
+      <picture>https://metr-plus.com.ua/img/970776.jpg</picture>
+      <description lang="ua">&lt;p&gt;Від 6 місяців Дитячі ходунки Bambi M 6134 виконані з високоміцного пластику з дотриманням стандартів безпеки. Вони регулюються по висоті в 3-х положеннях, підлаштовуючись під зріст дитини, обладнані зручним м&amp;#x27;яким сидінням, ігровий музичною панеллю, яка при необхідності знімається. Ви можете купити своєму малюкові ходунки Bambi M 6134 і тим самим сприяти фізичному розвитку дитини.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Характеристики дитячих ходунків Bambi M 6134:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Достатньо широка конструкція основи надає ходункам максимальну стійкість.&lt;/li&gt;&lt;li&gt;Дитячі ходунки регулюються по висоті в 3-х положеннях в міру зростання дитини.&lt;/li&gt;&lt;li&gt;М&amp;#x27;яке сидіння має високу спинку.&lt;/li&gt;&lt;li&gt;Музична ігрова панель знімна, розважить дитину рухомими елементами.&lt;/li&gt;&lt;li&gt;Ходунки оснащені 8-ма поворотними коліщатками, які дозволять дитині рухатися в будь-якому напрямку.&lt;/li&gt;&lt;li&gt;2 стопори.&lt;/li&gt;&lt;li&gt;Колеса виготовлені з силікону, що забезпечить безшумну їзду.&lt;/li&gt;&lt;li&gt;Діаметр коліс: 7 см.&lt;/li&gt;&lt;li&gt;Всі частини добре миються, що дозволяє без особливих зусиль завжди утримувати їх у чистоті.&lt;/li&gt;&lt;li&gt;Живлення: 2 батарейки типу АА (в комплект не входять).&lt;/li&gt;&lt;li&gt;Розміри ходунків (ДхШхВ): 68х56х52-56 см.&lt;/li&gt;&lt;li&gt;Висота від підлоги до столика: 40-44 см.&lt;/li&gt;&lt;li&gt;Висота від підлоги до сидіння: 30-35 см.&lt;/li&gt;&lt;li&gt;Висота від підлоги до спинки: 52-56 см.&lt;/li&gt;&lt;li&gt;Вага: 3,42 кг.&lt;/li&gt;&lt;li&gt;Розмір в упаковці: 71х13х63 см.&lt;/li&gt;&lt;li&gt;Вага в упаковці: 4,55 кг.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Bambi - провідна торгова марка, що випускає товари для Ваших малюків, використовує ергономічні рішення у поєднанні з сучасним дизайном та цікавою кольоровою гамою. Основні виробничі потужності компанії знаходяться в Китаї, а вся продукція виробляється згідно з європейськими стандартами якості.&lt;/p&gt;</description>
+      <vendor code="6f6hnf3rwxfrdrmq">Bambi</vendor>
       <country_of_origin code="chn">Китай</country_of_origin>
       <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
@@ -33157,10 +33372,10 @@
       <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
-    <offer id="M 6478EL-5" available="true">
+    <offer id="M 6478EL-5" available="false">
       <price>11700</price>
       <price_old>15210</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
       <category code="854">Дитячі електромобілі</category>
       <attribute_set code="854">Дитячі електромобілі</attribute_set>
       <name lang="ua">Мотоцикл M 6478EL-5</name>
@@ -34760,10 +34975,10 @@
       <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
-    <offer id="M 904-8" available="true">
+    <offer id="M 904-8" available="false">
       <price>4200</price>
       <price_old>5460</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
       <category code="873">Дитячі меблі</category>
       <attribute_set code="873">Дитячі меблі</attribute_set>
       <name lang="ua">Парта M 904-8</name>
@@ -34813,10 +35028,10 @@
       <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
-    <offer id="MB 16021-1" available="true">
+    <offer id="MB 16021-1" available="false">
       <price>3500</price>
       <price_old>4550</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
       <category code="4991">Дитячі велосипеди</category>
       <attribute_set code="4991">Дитячі велосипеди</attribute_set>
       <name lang="ua">Велосипед дитячий PROF1 16д. MB 16021-1</name>
@@ -37913,9 +38128,9 @@
       <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
-    <offer id="ME 1183 Dark Chocolate" available="true">
+    <offer id="ME 1183 Dark Chocolate" available="false">
       <price>15446.0</price>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
       <category code="846">Коляски</category>
       <attribute_set code="846">Коляски</attribute_set>
       <name lang="ua">Коляска універсальна 2в1 El Camino RIVIERA ME 1183 Dark Chocolat</name>
@@ -45564,10 +45779,10 @@
       <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
       <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
     </offer>
-    <offer id="WM19003-4" available="true">
+    <offer id="WM19003-4" available="false">
       <price>2800</price>
       <price_old>3640</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
       <name lang="ua">Гірка WM19003-4</name>
       <picture>https://metr-plus.com.ua/img/457630.jpg</picture>
       <picture>https://metr-plus.com.ua/img/454415.jpg</picture>
