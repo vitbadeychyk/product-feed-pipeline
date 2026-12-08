@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-05 15:57">
+<yml_catalog date="2026-12-08 05:29">
   <offers>
     <offer id="04-025B-DESK" available="false">
       <price>4200</price>
@@ -6617,8 +6617,8 @@
       <availability>in_stock</availability>
     </offer>
     <offer id="M 4274EL-1" available="true">
-      <price>10300</price>
-      <price_old>13390</price_old>
+      <price>11300</price>
+      <price_old>14690</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 4274EL-3" available="false">
@@ -6632,18 +6632,18 @@
       <availability>out_of_stock</availability>
     </offer>
     <offer id="M 4274EL-5" available="true">
-      <price>10300</price>
-      <price_old>13390</price_old>
+      <price>11300</price>
+      <price_old>14690</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 4274EL-6" available="true">
-      <price>10300</price>
-      <price_old>13390</price_old>
+      <price>11300</price>
+      <price_old>14690</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 4274EL-8" available="true">
-      <price>10300</price>
-      <price_old>13390</price_old>
+      <price>11300</price>
+      <price_old>14690</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 4274ELR-1" available="false">
@@ -7521,10 +7521,10 @@
       <price_old>22360</price_old>
       <availability>in_stock</availability>
     </offer>
-    <offer id="M 4802EL-1" available="true">
+    <offer id="M 4802EL-1" available="false">
       <price>3400</price>
       <price_old>4420</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="M 4802EL-3" available="false">
       <price>3300</price>
@@ -9811,25 +9811,25 @@
       <price_old>1300</price_old>
       <availability>in_stock</availability>
     </offer>
-    <offer id="M 5730EL-11" available="false">
-      <price>5400</price>
-      <price_old>7020</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 5730EL-11" available="true">
+      <price>7000</price>
+      <price_old>9100</price_old>
+      <availability>in_stock</availability>
     </offer>
-    <offer id="M 5730EL-2" available="false">
-      <price>5300</price>
-      <price_old>6890</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 5730EL-2" available="true">
+      <price>7000</price>
+      <price_old>9100</price_old>
+      <availability>in_stock</availability>
     </offer>
-    <offer id="M 5730EL-3" available="false">
-      <price>5300</price>
-      <price_old>6890</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 5730EL-3" available="true">
+      <price>7000</price>
+      <price_old>9100</price_old>
+      <availability>in_stock</availability>
     </offer>
-    <offer id="M 5730ELR-11" available="false">
-      <price>5500</price>
-      <price_old>7150</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 5730ELR-11" available="true">
+      <price>7300</price>
+      <price_old>9490</price_old>
+      <availability>in_stock</availability>
     </offer>
     <offer id="M 5730ELR-2" available="false">
       <price>5500</price>
@@ -10192,8 +10192,8 @@
       <availability>out_of_stock</availability>
     </offer>
     <offer id="M 5774EL-1-5" available="true">
-      <price>15800</price>
-      <price_old>20540</price_old>
+      <price>14900</price>
+      <price_old>19370</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 5774ELS-2" available="true">
@@ -10806,10 +10806,10 @@
       <price_old>1430</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="M 5829-ST GEAR" available="true">
+    <offer id="M 5829-ST GEAR" available="false">
       <price>1100</price>
       <price_old>1430</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="M 5829-ST WHEEL" available="false">
       <price>1000</price>
@@ -10867,14 +10867,14 @@
       <availability>out_of_stock</availability>
     </offer>
     <offer id="M 5830EBLR-1" available="true">
-      <price>15200</price>
-      <price_old>19760</price_old>
+      <price>14300</price>
+      <price_old>18590</price_old>
       <availability>in_stock</availability>
     </offer>
-    <offer id="M 5830EBLR-2" available="false">
-      <price>15200</price>
-      <price_old>19760</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 5830EBLR-2" available="true">
+      <price>14300</price>
+      <price_old>18590</price_old>
+      <availability>in_stock</availability>
     </offer>
     <offer id="M 5831-GEAR BOX" available="false">
       <price>1400</price>
@@ -13447,18 +13447,18 @@
       <availability>out_of_stock</availability>
     </offer>
     <offer id="M 6132EBLR-4" available="true">
-      <price>23600</price>
-      <price_old>30680</price_old>
+      <price>22400</price>
+      <price_old>29120</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6132EBLR-5" available="true">
-      <price>23600</price>
-      <price_old>30680</price_old>
+      <price>22400</price>
+      <price_old>29120</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6132EBLR-8" available="true">
-      <price>23600</price>
-      <price_old>30680</price_old>
+      <price>22400</price>
+      <price_old>29120</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6133- EVA WHEEL" available="false">
@@ -13682,8 +13682,8 @@
       <availability>out_of_stock</availability>
     </offer>
     <offer id="M 6141EBLR-3" available="true">
-      <price>11000</price>
-      <price_old>14300</price_old>
+      <price>11600</price>
+      <price_old>15080</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6141EBLR-5" available="false">
@@ -13691,15 +13691,15 @@
       <price_old>11310</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="M 6141EBLR-6" available="false">
-      <price>8700</price>
-      <price_old>11310</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 6141EBLR-6" available="true">
+      <price>11600</price>
+      <price_old>15080</price_old>
+      <availability>in_stock</availability>
     </offer>
-    <offer id="M 6141EBLR-8" available="false">
-      <price>8700</price>
-      <price_old>11310</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 6141EBLR-8" available="true">
+      <price>11600</price>
+      <price_old>15080</price_old>
+      <availability>in_stock</availability>
     </offer>
     <offer id="M 6142,M6143-L-GEAR BOX" available="true">
       <price>1100</price>
@@ -13812,8 +13812,8 @@
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6145(A)EBR-7" available="true">
-      <price>5100</price>
-      <price_old>6630</price_old>
+      <price>5200</price>
+      <price_old>6760</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6145(A)EBR-8" available="false">
@@ -16832,23 +16832,23 @@
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6299-12" available="true">
-      <price>2200</price>
-      <price_old>2860</price_old>
+      <price>2100</price>
+      <price_old>2730</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6299-6" available="true">
-      <price>2200</price>
-      <price_old>2860</price_old>
+      <price>2100</price>
+      <price_old>2730</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6299-7" available="true">
-      <price>2200</price>
-      <price_old>2860</price_old>
+      <price>2100</price>
+      <price_old>2730</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6299-8" available="true">
-      <price>2200</price>
-      <price_old>2860</price_old>
+      <price>2100</price>
+      <price_old>2730</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6300EBLR-11-6" available="false">
@@ -17632,18 +17632,18 @@
       <availability>out_of_stock</availability>
     </offer>
     <offer id="M 6322EBLR-1" available="true">
-      <price>15800</price>
-      <price_old>20540</price_old>
+      <price>19300</price>
+      <price_old>25090</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6322EBLR-3" available="true">
-      <price>15800</price>
-      <price_old>20540</price_old>
+      <price>19300</price>
+      <price_old>25090</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6322EBLR-6" available="true">
-      <price>15800</price>
-      <price_old>20540</price_old>
+      <price>19300</price>
+      <price_old>25090</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6323EBLR-11-6" available="true">
@@ -17782,23 +17782,23 @@
       <availability>out_of_stock</availability>
     </offer>
     <offer id="M 6325EBLR-1" available="true">
-      <price>9400</price>
-      <price_old>12220</price_old>
+      <price>9000</price>
+      <price_old>11700</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6325EBLR-2" available="true">
-      <price>9400</price>
-      <price_old>12220</price_old>
+      <price>9000</price>
+      <price_old>11700</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6325EBLR-3" available="true">
-      <price>9400</price>
-      <price_old>12220</price_old>
+      <price>9000</price>
+      <price_old>11700</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6325EBLR-8" available="true">
-      <price>9400</price>
-      <price_old>12220</price_old>
+      <price>9000</price>
+      <price_old>11700</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6327-F-PLASTIC WHEEL" available="true">
@@ -18546,10 +18546,10 @@
       <price_old>1300</price_old>
       <availability>in_stock</availability>
     </offer>
-    <offer id="M 6360-RC" available="true">
+    <offer id="M 6360-RC" available="false">
       <price>1000</price>
       <price_old>1300</price_old>
-      <availability>in_stock</availability>
+      <availability>out_of_stock</availability>
     </offer>
     <offer id="M 6360-RC RECEIVER" available="true">
       <price>1000</price>
@@ -19066,30 +19066,30 @@
       <price_old>1300</price_old>
       <availability>in_stock</availability>
     </offer>
-    <offer id="M 6378EL-1" available="false">
-      <price>5300</price>
-      <price_old>6890</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 6378EL-1" available="true">
+      <price>6400</price>
+      <price_old>8320</price_old>
+      <availability>in_stock</availability>
     </offer>
-    <offer id="M 6378EL-2" available="false">
-      <price>5300</price>
-      <price_old>6890</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 6378EL-2" available="true">
+      <price>6400</price>
+      <price_old>8320</price_old>
+      <availability>in_stock</availability>
     </offer>
-    <offer id="M 6378EL-3" available="false">
-      <price>5300</price>
-      <price_old>6890</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 6378EL-3" available="true">
+      <price>6400</price>
+      <price_old>8320</price_old>
+      <availability>in_stock</availability>
     </offer>
     <offer id="M 6378EL-7" available="false">
       <price>5300</price>
       <price_old>6890</price_old>
       <availability>out_of_stock</availability>
     </offer>
-    <offer id="M 6378EL-8" available="false">
-      <price>5300</price>
-      <price_old>6890</price_old>
-      <availability>out_of_stock</availability>
+    <offer id="M 6378EL-8" available="true">
+      <price>6400</price>
+      <price_old>8320</price_old>
+      <availability>in_stock</availability>
     </offer>
     <offer id="M 6379-EVA WHEEL" available="true">
       <price>1300</price>
@@ -19657,8 +19657,8 @@
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6515ELR-3" available="true">
-      <price>6100</price>
-      <price_old>7930</price_old>
+      <price>5800</price>
+      <price_old>7540</price_old>
       <availability>in_stock</availability>
     </offer>
     <offer id="M 6516-F-PLASTIC WHEEL" available="true">
