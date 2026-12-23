@@ -1,5 +1,5 @@
 {
-  "total": 3102,
+  "total": 3105,
   "unresolved_count": 246,
   "unresolved": [
     {
@@ -1233,7 +1233,7 @@
       "name": "Гірка YG2020-2-1-8"
     }
   ],
-  "fallback_count": 1180,
+  "fallback_count": 1183,
   "fallback_assignments": [
     {
       "sku": "1000D-BATTERY-SET",
@@ -8432,6 +8432,13 @@
       "rule": "fallback_195"
     },
     {
+      "sku": "M 6575-CHARGER",
+      "supplier_category_id": "195",
+      "name": "Зарядний пристрій M 6575-CHARGER",
+      "epicentr_category_code": "7153",
+      "rule": "fallback_195"
+    },
+    {
       "sku": "M 6575-F WHEEL",
       "supplier_category_id": "195",
       "name": "Покришка M 6575-F WHEEL",
@@ -8509,6 +8516,13 @@
       "rule": "fallback_195"
     },
     {
+      "sku": "M 6576-GEAR BOX",
+      "supplier_category_id": "195",
+      "name": "Редуктор у зборі з мотором M 6576-GEAR BOX",
+      "epicentr_category_code": "7153",
+      "rule": "fallback_195"
+    },
+    {
       "sku": "M 6576-R-EVA-WHEEL",
       "supplier_category_id": "195",
       "name": "Колесо M 6576-R-EVA-WHEEL",
@@ -8519,6 +8533,13 @@
       "sku": "M 6576-RC",
       "supplier_category_id": "195",
       "name": "Пульт керування M 6576-RC",
+      "epicentr_category_code": "7153",
+      "rule": "fallback_195"
+    },
+    {
+      "sku": "M 6576-RC RECEIVER",
+      "supplier_category_id": "195",
+      "name": "Блок керування M 6576-RC RECEIVER",
       "epicentr_category_code": "7153",
       "rule": "fallback_195"
     },
@@ -10899,6 +10920,7 @@
       "M 6571-ST GEAR",
       "M 6571-ST WHEEL",
       "M 6575-Brake",
+      "M 6575-CHARGER",
       "M 6575-F WHEEL",
       "M 6575-F-Brake disc",
       "M 6575-F-Suspencion",
@@ -10912,8 +10934,10 @@
       "M 6575AL-5(24V)",
       "M 6576-BLUETOOTH",
       "M 6576-F-EVA-WHEEL",
+      "M 6576-GEAR BOX",
       "M 6576-R-EVA-WHEEL",
       "M 6576-RC",
+      "M 6576-RC RECEIVER",
       "M 6576-ST GEAR",
       "M 6581-DASHBOARD",
       "M 6581-EVA WHEEL",
@@ -11258,8 +11282,8 @@
     ]
   },
   "parameters_needing_reference": {
-    "Матеріал": 6140,
-    "Розмір упаковки": 1686,
+    "Матеріал": 6146,
+    "Розмір упаковки": 1688,
     "Тип пакування": 750,
     "Серія": 92,
     "Бренд": 92,
@@ -13613,6 +13637,7 @@
     "M 6571EBLR-4",
     "M 6571EBLR-8",
     "M 6575-Brake",
+    "M 6575-CHARGER",
     "M 6575-F WHEEL",
     "M 6575-F-Brake disc",
     "M 6575-F-Suspencion",
@@ -13626,8 +13651,10 @@
     "M 6575AL-5(24V)",
     "M 6576-BLUETOOTH",
     "M 6576-F-EVA-WHEEL",
+    "M 6576-GEAR BOX",
     "M 6576-R-EVA-WHEEL",
     "M 6576-RC",
+    "M 6576-RC RECEIVER",
     "M 6576-ST GEAR",
     "M 6580EBLR-3",
     "M 6580EBLR-4",
