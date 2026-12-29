@@ -13085,7 +13085,7 @@
             <image>https://metr-plus.com.ua/img/1041019.jpg</image>
                 <available>true</available>
             <vendor>EL CAMINO</vendor>
-            <vendorCode>ME 1178-1 Taupe Beige</vendorCode>
+            <vendorCode>ME 1178-1 Taupe Beig</vendorCode>
             <barcode>6903317810536</barcode>
             <description><![CDATA[3 полож.спинки, льон, дуга з іграшками, беж]]></description>
             <description_ua><![CDATA[3 полож.спинки, льон, дуга з іграшками, беж]]></description_ua>
@@ -13774,7 +13774,7 @@
             <image>https://metr-plus.com.ua/img/1029228.jpg</image>
                 <available>true</available>
             <vendor>Без бренду</vendor>
-            <vendorCode></vendorCode>
+            <vendorCode>QC-BB03</vendorCode>
             <barcode>6903317820832</barcode>
             <description><![CDATA[53-44-в70см, дошка 33-47,5см (магнитна, для малювання маркером), 2 колеса, стільчик, в кор-ці, 66-53-16см]]></description>
             <description_ua><![CDATA[53-44-в70см, дошка 33-47,5см (магнітна, для малювання маркером), 2 колеса, стільчик, в кор-ці, 66-53-16см]]></description_ua>
@@ -15253,7 +15253,7 @@
             <image>https://metr-plus.com.ua/img/1155181.jpg</image>
                 <available>true</available>
             <vendor>EL CAMINO</vendor>
-            <vendorCode>ME 1183 Hot Chocolate</vendorCode>
+            <vendorCode>ME 1183 Hot Chocolat</vendorCode>
             <barcode>6903317830336</barcode>
             <description><![CDATA[трубка+прогул. блок, рюкзак, дождевик, моск.сетка, адаптеры для люльки, корич.]]></description>
             <description_ua><![CDATA[люлька+прогул. блок, рюкзак, дощовик, моск.сітка, адаптери для люльки, коричн]]></description_ua>
@@ -25093,7 +25093,7 @@
             <image>https://metr-plus.com.ua/img/964752.jpg</image>
                 <available>true</available>
             <vendor>EL CAMINO</vendor>
-            <vendorCode>ME 1193 Beige Praline</vendorCode>
+            <vendorCode>ME 1193 Beige Pralin</vendorCode>
             <barcode>6903317735983</barcode>
             <description><![CDATA[3 кол.резина а.п. (12/10) поворот сид.,скоросъемные кол.тормоза,склад.руль,свет,подшип.,сумка,бежевый]]></description>
             <description_ua><![CDATA[3 кол.гума а.п. (12/10) поворот сид.,швидкоз&apos;ємні кол.гальма,склад.кермо,світло,підшип.,сумка,бежевий]]></description_ua>
@@ -32328,36 +32328,6 @@
                 <value lang="ru">метал, пластмаса</value>
             </param>
         </item>
-        <item id="320526" selling_type="r">
-            <name>Трактор M 6219EBLR-5</name>
-            <name_ua>Трактор M 6219EBLR-5</name_ua>
-            <categoryId>77</categoryId>
-            <price>9224</price>
-                <url>https://metr-plus.com.ua/index.php?section=77&amp;id=320526&amp;lang=uk</url>
-            <quantity_in_stock>1</quantity_in_stock>
-            <currencyId>UAH</currencyId>
-            <image>https://metr-plus.com.ua/img/1003419.jpg</image>
-            <image>https://metr-plus.com.ua/img/1004651.jpg</image>
-            <image>https://metr-plus.com.ua/img/1004652.jpg</image>
-            <image>https://metr-plus.com.ua/img/1004653.jpg</image>
-            <image>https://metr-plus.com.ua/img/1004654.jpg</image>
-            <image>https://metr-plus.com.ua/img/1004655.jpg</image>
-            <image>https://metr-plus.com.ua/img/1004656.jpg</image>
-            <image>https://metr-plus.com.ua/img/1004657.jpg</image>
-            <image>https://metr-plus.com.ua/img/1004658.jpg</image>
-            <image>https://metr-plus.com.ua/img/1004659.jpg</image>
-            <image>https://metr-plus.com.ua/img/1004660.jpg</image>
-                <available>true</available>
-            <vendor>Bambi Racer</vendor>
-            <vendorCode>M 6219EBLR-5</vendorCode>
-            <barcode>6903317773305</barcode>
-            <description><![CDATA[2,4G р/к, з причепом, 1акум.12V4,5AH, 2мотори25W, MP3, USB, TF, шкір.сид., музика, світло, зелений]]></description>
-            <description_ua><![CDATA[2,4G р/к, з причепом, 1акум.12V4,5AH, 2мотори25W, MP3, USB, TF, шкір.сид., музика, світло, зелений]]></description_ua>
-            <param name="Матеріал">
-                <value lang="uk">метал, пластмаса</value>
-                <value lang="ru">метал, пластмаса</value>
-            </param>
-        </item>
         <item id="329920" selling_type="r">
             <name>Джип M 6257EBLR-1</name>
             <name_ua>Джип M 6257EBLR-1</name_ua>
@@ -32668,6 +32638,36 @@
             <barcode>6903317763740</barcode>
             <description><![CDATA[(1шт) 2,4G р/к, 1акум24V5AH, 2мотора200W, MP3, USB, TF, EVA, BLUETOOTH, музика, світло, шкіра, рожевий]]></description>
             <description_ua><![CDATA[(1шт) 2,4G р/к, 1акум24V5AH, 2мотора200W, MP3, USB, TF, EVA, BLUETOOTH, музика, світло, шкіра, рожевий]]></description_ua>
+            <param name="Матеріал">
+                <value lang="uk">метал, пластмаса</value>
+                <value lang="ru">метал, пластмаса</value>
+            </param>
+        </item>
+        <item id="320526" selling_type="r">
+            <name>Трактор M 6219EBLR-5</name>
+            <name_ua>Трактор M 6219EBLR-5</name_ua>
+            <categoryId>77</categoryId>
+            <price>9224</price>
+                <url>https://metr-plus.com.ua/index.php?section=77&amp;id=320526&amp;lang=uk</url>
+            <quantity_in_stock>1</quantity_in_stock>
+            <currencyId>UAH</currencyId>
+            <image>https://metr-plus.com.ua/img/1003419.jpg</image>
+            <image>https://metr-plus.com.ua/img/1004651.jpg</image>
+            <image>https://metr-plus.com.ua/img/1004652.jpg</image>
+            <image>https://metr-plus.com.ua/img/1004653.jpg</image>
+            <image>https://metr-plus.com.ua/img/1004654.jpg</image>
+            <image>https://metr-plus.com.ua/img/1004655.jpg</image>
+            <image>https://metr-plus.com.ua/img/1004656.jpg</image>
+            <image>https://metr-plus.com.ua/img/1004657.jpg</image>
+            <image>https://metr-plus.com.ua/img/1004658.jpg</image>
+            <image>https://metr-plus.com.ua/img/1004659.jpg</image>
+            <image>https://metr-plus.com.ua/img/1004660.jpg</image>
+                <available>true</available>
+            <vendor>Bambi Racer</vendor>
+            <vendorCode>M 6219EBLR-5</vendorCode>
+            <barcode>6903317773305</barcode>
+            <description><![CDATA[2,4G р/к, з причепом, 1акум.12V4,5AH, 2мотори25W, MP3, USB, TF, шкір.сид., музика, світло, зелений]]></description>
+            <description_ua><![CDATA[2,4G р/к, з причепом, 1акум.12V4,5AH, 2мотори25W, MP3, USB, TF, шкір.сид., музика, світло, зелений]]></description_ua>
             <param name="Матеріал">
                 <value lang="uk">метал, пластмаса</value>
                 <value lang="ru">метал, пластмаса</value>
@@ -33148,6 +33148,59 @@
                 <value lang="ru">метал, пластмаса</value>
             </param>
         </item>
+        <item id="295389" selling_type="r">
+            <name>Джип M 5789EBLR-3</name>
+            <name_ua>Джип M 5789EBLR-3</name_ua>
+            <categoryId>77</categoryId>
+            <price>5354</price>
+                <url>https://metr-plus.com.ua/index.php?section=77&amp;id=295389&amp;lang=uk</url>
+            <quantity_in_stock>1</quantity_in_stock>
+            <currencyId>UAH</currencyId>
+            <image>https://metr-plus.com.ua/img/896714.jpg</image>
+            <image>https://metr-plus.com.ua/img/894901.jpg</image>
+            <image>https://metr-plus.com.ua/img/894902.jpg</image>
+            <image>https://metr-plus.com.ua/img/894903.jpg</image>
+            <image>https://metr-plus.com.ua/img/894904.jpg</image>
+            <image>https://metr-plus.com.ua/img/894905.jpg</image>
+            <image>https://metr-plus.com.ua/img/894906.jpg</image>
+            <image>https://metr-plus.com.ua/img/894907.jpg</image>
+                <available>true</available>
+            <vendor>Bambi Racer</vendor>
+            <vendorCode>M 5789EBLR-3</vendorCode>
+            <barcode>6903317631421</barcode>
+            <description><![CDATA[2,4G р/к, машина 3в1(каталка-толокар,батьк.ручка), 1акум6V7AH,2мотор14W, муз, світло, шкіра,колесаEVA, MP3, bluetooth,червоний]]></description>
+            <description_ua><![CDATA[2,4G р/к, машина 3в1(каталка-толокар,батьк.ручка), 1акум6V7AH,2мотор14W, муз, світло, шкіра,колесаEVA, MP3, bluetooth,червоний]]></description_ua>
+            <param name="Матеріал">
+                <value lang="uk">метал, пластмаса</value>
+                <value lang="ru">метал, пластмаса</value>
+            </param>
+        </item>
+        <item id="295390" selling_type="r">
+            <name>Джип M 5789EBLR-4</name>
+            <name_ua>Джип M 5789EBLR-4</name_ua>
+            <categoryId>77</categoryId>
+            <price>5354</price>
+                <url>https://metr-plus.com.ua/index.php?section=77&amp;id=295390&amp;lang=uk</url>
+            <quantity_in_stock>1</quantity_in_stock>
+            <currencyId>UAH</currencyId>
+            <image>https://metr-plus.com.ua/img/887284.jpg</image>
+            <image>https://metr-plus.com.ua/img/894870.jpg</image>
+            <image>https://metr-plus.com.ua/img/894871.jpg</image>
+            <image>https://metr-plus.com.ua/img/894872.jpg</image>
+            <image>https://metr-plus.com.ua/img/894873.jpg</image>
+            <image>https://metr-plus.com.ua/img/894874.jpg</image>
+            <image>https://metr-plus.com.ua/img/894875.jpg</image>
+                <available>true</available>
+            <vendor>Bambi Racer</vendor>
+            <vendorCode>M 5789EBLR-4</vendorCode>
+            <barcode>6903317631438</barcode>
+            <description><![CDATA[2,4G р/к, машина 3в1(каталка-толокар,батьк.ручка), 1акум6V7AH,2мотор14W, муз, світло, шкіра,колесаEVA, MP3, bluetooth,блакитний]]></description>
+            <description_ua><![CDATA[2,4G р/к, машина 3в1(каталка-толокар,батьк.ручка), 1акум6V7AH,2мотор14W, муз, світло, шкіра,колесаEVA, MP3, bluetooth,блакитний]]></description_ua>
+            <param name="Матеріал">
+                <value lang="uk">метал, пластмаса</value>
+                <value lang="ru">метал, пластмаса</value>
+            </param>
+        </item>
         <item id="311719" selling_type="r">
             <name>Квадроцикл M 6126EBLR-8</name>
             <name_ua>Квадроцикл M 6126EBLR-8</name_ua>
@@ -33175,28 +33228,31 @@
                 <value lang="ru">метал, пластмаса</value>
             </param>
         </item>
-        <item id="312051" selling_type="r">
-            <name>Квадроцикл M 6123EBLR-6</name>
-            <name_ua>Квадроцикл M 6123EBLR-6</name_ua>
+        <item id="332332" selling_type="r">
+            <name>Машина M 6268EBLR-1</name>
+            <name_ua>Машина M 6268EBLR-1</name_ua>
             <categoryId>77</categoryId>
-            <price>4386</price>
-                <url>https://metr-plus.com.ua/index.php?section=77&amp;id=312051&amp;lang=uk</url>
+            <price>12738</price>
+                <url>https://metr-plus.com.ua/index.php?section=77&amp;id=332332&amp;lang=uk</url>
             <quantity_in_stock>1</quantity_in_stock>
             <currencyId>UAH</currencyId>
-            <image>https://metr-plus.com.ua/img/968446.jpg</image>
-            <image>https://metr-plus.com.ua/img/970725.jpg</image>
-            <image>https://metr-plus.com.ua/img/970726.jpg</image>
-            <image>https://metr-plus.com.ua/img/970727.jpg</image>
-            <image>https://metr-plus.com.ua/img/970728.jpg</image>
-            <image>https://metr-plus.com.ua/img/970729.jpg</image>
-            <image>https://metr-plus.com.ua/img/970730.jpg</image>
-            <image>https://metr-plus.com.ua/img/970731.jpg</image>
+            <image>https://metr-plus.com.ua/img/1026754.jpg</image>
+            <image>https://metr-plus.com.ua/img/1030410.jpg</image>
+            <image>https://metr-plus.com.ua/img/1030409.jpg</image>
+            <image>https://metr-plus.com.ua/img/1030412.jpg</image>
+            <image>https://metr-plus.com.ua/img/1030411.jpg</image>
+            <image>https://metr-plus.com.ua/img/1030415.jpg</image>
+            <image>https://metr-plus.com.ua/img/1030419.jpg</image>
+            <image>https://metr-plus.com.ua/img/1030414.jpg</image>
+            <image>https://metr-plus.com.ua/img/1030417.jpg</image>
+            <image>https://metr-plus.com.ua/img/1030416.jpg</image>
+            <image>https://metr-plus.com.ua/img/1030413.jpg</image>
                 <available>true</available>
-            <vendor>Bambi Racer</vendor>
-            <vendorCode>M 6123EBLR-6</vendorCode>
-            <barcode>6903317738243</barcode>
-            <description><![CDATA[3в1 (каталка-толокар с батьк.ручкой), 2,4G р/к, 1*6V4,5AH, 1*25W, BLUETOOTH, MP3, USB, EVA, TF, муз, світ, шкіра, жовтий]]></description>
-            <description_ua><![CDATA[3в1 (каталка-толокар з батьк.ручкою), 2,4G р/к, 1*6V4,5AH, 1*25W, BLUETOOTH, MP3, USB, EVA, TF, муз, світ, шкіра, жовтий]]></description_ua>
+            <vendor>Без бренду</vendor>
+            <vendorCode>M 6268EBLR-1</vendorCode>
+            <barcode>6903317797950</barcode>
+            <description><![CDATA[р/к2,4G, 2мотора35W, 1акум12V7AH, муз, світло, MP3, TF, USB, EVA, BLUETOOTH, шкіра, білий]]></description>
+            <description_ua><![CDATA[р/к2,4G, 2мотора35W, 1акум12V7AH, муз, світло, MP3, TF, USB, EVA, BLUETOOTH, шкіра, білий]]></description_ua>
             <param name="Матеріал">
                 <value lang="uk">метал, пластмаса</value>
                 <value lang="ru">метал, пластмаса</value>
@@ -33999,33 +34055,6 @@
             <barcode>6903317473205</barcode>
             <description><![CDATA[2,4G, 2мотора35W, 1аккум12V10AH, EVA, кожа, белый]]></description>
             <description_ua><![CDATA[2,4G, 2мотори 35W, 1аккум12V10AH, EVA, шкіра, білий]]></description_ua>
-            <param name="Матеріал">
-                <value lang="uk">метал, пластмаса</value>
-                <value lang="ru">метал, пластмаса</value>
-            </param>
-        </item>
-        <item id="312052" selling_type="r">
-            <name>Квадроцикл M 6123EBLR-8</name>
-            <name_ua>Квадроцикл M 6123EBLR-8</name_ua>
-            <categoryId>77</categoryId>
-            <price>4386</price>
-                <url>https://metr-plus.com.ua/index.php?section=77&amp;id=312052&amp;lang=uk</url>
-            <quantity_in_stock>1</quantity_in_stock>
-            <currencyId>UAH</currencyId>
-            <image>https://metr-plus.com.ua/img/968447.jpg</image>
-            <image>https://metr-plus.com.ua/img/970732.jpg</image>
-            <image>https://metr-plus.com.ua/img/970733.jpg</image>
-            <image>https://metr-plus.com.ua/img/970734.jpg</image>
-            <image>https://metr-plus.com.ua/img/970735.jpg</image>
-            <image>https://metr-plus.com.ua/img/970736.jpg</image>
-            <image>https://metr-plus.com.ua/img/970737.jpg</image>
-            <image>https://metr-plus.com.ua/img/970738.jpg</image>
-                <available>true</available>
-            <vendor>Bambi Racer</vendor>
-            <vendorCode>M 6123EBLR-8</vendorCode>
-            <barcode>6903317738250</barcode>
-            <description><![CDATA[3в1 (каталка-толокар с батьк.ручкой), 2,4G р/к, 1*6V4,5AH, 1*25W, BLUETOOTH, MP3, USB, EVA, TF, муз, світ, шкіра, рожев]]></description>
-            <description_ua><![CDATA[3в1 (каталка-толокар з батьк.ручкою), 2,4G р/к, 1*6V4,5AH, 1*25W, BLUETOOTH, MP3, USB, EVA, TF, муз, світ, шкіра, рожевий]]></description_ua>
             <param name="Матеріал">
                 <value lang="uk">метал, пластмаса</value>
                 <value lang="ru">метал, пластмаса</value>
@@ -35149,36 +35178,6 @@
                 <value lang="ru">метал, пластмаса</value>
             </param>
         </item>
-        <item id="346368" selling_type="r">
-            <name>Трактор M 6269EBLR-4</name>
-            <name_ua>Трактор M 6269EBLR-4</name_ua>
-            <categoryId>77</categoryId>
-            <price>9157</price>
-                <url>https://metr-plus.com.ua/index.php?section=77&amp;id=346368&amp;lang=uk</url>
-            <quantity_in_stock>1</quantity_in_stock>
-            <currencyId>UAH</currencyId>
-            <image>https://metr-plus.com.ua/img/1117462.jpg</image>
-            <image>https://metr-plus.com.ua/img/1133182.jpg</image>
-            <image>https://metr-plus.com.ua/img/1133184.jpg</image>
-            <image>https://metr-plus.com.ua/img/1133183.jpg</image>
-            <image>https://metr-plus.com.ua/img/1133185.jpg</image>
-            <image>https://metr-plus.com.ua/img/1133186.jpg</image>
-            <image>https://metr-plus.com.ua/img/1133188.jpg</image>
-            <image>https://metr-plus.com.ua/img/1133187.jpg</image>
-            <image>https://metr-plus.com.ua/img/1133189.jpg</image>
-            <image>https://metr-plus.com.ua/img/1133191.jpg</image>
-            <image>https://metr-plus.com.ua/img/1133190.jpg</image>
-                <available>true</available>
-            <vendor>Bambi Racer</vendor>
-            <vendorCode>M 6269EBLR-4</vendorCode>
-            <barcode>6903317798018</barcode>
-            <description><![CDATA[р/к2,4G, 3в1(каталка-толокар, причеп), 2мотора35W, 1акум12V4,5AH, муз, світло, EVA, BLUETOOTH, шкіра, синій]]></description>
-            <description_ua><![CDATA[р/к2,4G, 3в1(каталка-толокар, причеп), 2мотора35W, 1акум12V4,5AH, муз, світло, EVA, BLUETOOTH, шкіра, синій]]></description_ua>
-            <param name="Матеріал">
-                <value lang="uk">метал, пластмаса</value>
-                <value lang="ru">метал, пластмаса</value>
-            </param>
-        </item>
         <item id="266105" selling_type="r">
             <name>Машина M 4806EBLR-4</name>
             <name_ua>Машина M 4806EBLR-4</name_ua>
@@ -35350,11 +35349,38 @@
                 <value lang="ru">метал, пластмаса</value>
             </param>
         </item>
+        <item id="312051" selling_type="r">
+            <name>Квадроцикл M 6123EBLR-6</name>
+            <name_ua>Квадроцикл M 6123EBLR-6</name_ua>
+            <categoryId>77</categoryId>
+            <price>4580</price>
+                <url>https://metr-plus.com.ua/index.php?section=77&amp;id=312051&amp;lang=uk</url>
+            <quantity_in_stock>1</quantity_in_stock>
+            <currencyId>UAH</currencyId>
+            <image>https://metr-plus.com.ua/img/968446.jpg</image>
+            <image>https://metr-plus.com.ua/img/970725.jpg</image>
+            <image>https://metr-plus.com.ua/img/970726.jpg</image>
+            <image>https://metr-plus.com.ua/img/970727.jpg</image>
+            <image>https://metr-plus.com.ua/img/970728.jpg</image>
+            <image>https://metr-plus.com.ua/img/970729.jpg</image>
+            <image>https://metr-plus.com.ua/img/970730.jpg</image>
+            <image>https://metr-plus.com.ua/img/970731.jpg</image>
+                <available>true</available>
+            <vendor>Bambi Racer</vendor>
+            <vendorCode>M 6123EBLR-6</vendorCode>
+            <barcode>6903317738243</barcode>
+            <description><![CDATA[3в1 (каталка-толокар с батьк.ручкой), 2,4G р/к, 1*6V4,5AH, 1*25W, BLUETOOTH, MP3, USB, EVA, TF, муз, світ, шкіра, жовтий]]></description>
+            <description_ua><![CDATA[3в1 (каталка-толокар з батьк.ручкою), 2,4G р/к, 1*6V4,5AH, 1*25W, BLUETOOTH, MP3, USB, EVA, TF, муз, світ, шкіра, жовтий]]></description_ua>
+            <param name="Матеріал">
+                <value lang="uk">метал, пластмаса</value>
+                <value lang="ru">метал, пластмаса</value>
+            </param>
+        </item>
         <item id="327967" selling_type="r">
             <name>Електрокарт M 6145(A)EBR-15</name>
             <name_ua>Електрокарт M 6145(A)EBR-15</name_ua>
             <categoryId>77</categoryId>
-            <price>4762</price>
+            <price>5186</price>
                 <url>https://metr-plus.com.ua/index.php?section=77&amp;id=327967&amp;lang=uk</url>
             <quantity_in_stock>1</quantity_in_stock>
             <currencyId>UAH</currencyId>
@@ -35440,7 +35466,7 @@
             <name>Електрокарт M 6145(A)EBR-2</name>
             <name_ua>Електрокарт M 6145(A)EBR-2</name_ua>
             <categoryId>77</categoryId>
-            <price>4762</price>
+            <price>5186</price>
                 <url>https://metr-plus.com.ua/index.php?section=77&amp;id=327962&amp;lang=uk</url>
             <quantity_in_stock>1</quantity_in_stock>
             <currencyId>UAH</currencyId>
@@ -35521,6 +35547,63 @@
                 <value lang="ru">метал, пластмаса</value>
             </param>
         </item>
+        <item id="346368" selling_type="r">
+            <name>Трактор M 6269EBLR-4</name>
+            <name_ua>Трактор M 6269EBLR-4</name_ua>
+            <categoryId>77</categoryId>
+            <price>9158</price>
+                <url>https://metr-plus.com.ua/index.php?section=77&amp;id=346368&amp;lang=uk</url>
+            <quantity_in_stock>1</quantity_in_stock>
+            <currencyId>UAH</currencyId>
+            <image>https://metr-plus.com.ua/img/1117462.jpg</image>
+            <image>https://metr-plus.com.ua/img/1133182.jpg</image>
+            <image>https://metr-plus.com.ua/img/1133184.jpg</image>
+            <image>https://metr-plus.com.ua/img/1133183.jpg</image>
+            <image>https://metr-plus.com.ua/img/1133185.jpg</image>
+            <image>https://metr-plus.com.ua/img/1133186.jpg</image>
+            <image>https://metr-plus.com.ua/img/1133188.jpg</image>
+            <image>https://metr-plus.com.ua/img/1133187.jpg</image>
+            <image>https://metr-plus.com.ua/img/1133189.jpg</image>
+            <image>https://metr-plus.com.ua/img/1133191.jpg</image>
+            <image>https://metr-plus.com.ua/img/1133190.jpg</image>
+                <available>true</available>
+            <vendor>Bambi Racer</vendor>
+            <vendorCode>M 6269EBLR-4</vendorCode>
+            <barcode>6903317798018</barcode>
+            <description><![CDATA[р/к2,4G, 3в1(каталка-толокар, причеп), 2мотора35W, 1акум12V4,5AH, муз, світло, EVA, BLUETOOTH, шкіра, синій]]></description>
+            <description_ua><![CDATA[р/к2,4G, 3в1(каталка-толокар, причеп), 2мотора35W, 1акум12V4,5AH, муз, світло, EVA, BLUETOOTH, шкіра, синій]]></description_ua>
+            <param name="Матеріал">
+                <value lang="uk">метал, пластмаса</value>
+                <value lang="ru">метал, пластмаса</value>
+            </param>
+        </item>
+        <item id="312052" selling_type="r">
+            <name>Квадроцикл M 6123EBLR-8</name>
+            <name_ua>Квадроцикл M 6123EBLR-8</name_ua>
+            <categoryId>77</categoryId>
+            <price>4580</price>
+                <url>https://metr-plus.com.ua/index.php?section=77&amp;id=312052&amp;lang=uk</url>
+            <quantity_in_stock>1</quantity_in_stock>
+            <currencyId>UAH</currencyId>
+            <image>https://metr-plus.com.ua/img/968447.jpg</image>
+            <image>https://metr-plus.com.ua/img/970732.jpg</image>
+            <image>https://metr-plus.com.ua/img/970733.jpg</image>
+            <image>https://metr-plus.com.ua/img/970734.jpg</image>
+            <image>https://metr-plus.com.ua/img/970735.jpg</image>
+            <image>https://metr-plus.com.ua/img/970736.jpg</image>
+            <image>https://metr-plus.com.ua/img/970737.jpg</image>
+            <image>https://metr-plus.com.ua/img/970738.jpg</image>
+                <available>true</available>
+            <vendor>Bambi Racer</vendor>
+            <vendorCode>M 6123EBLR-8</vendorCode>
+            <barcode>6903317738250</barcode>
+            <description><![CDATA[3в1 (каталка-толокар с батьк.ручкой), 2,4G р/к, 1*6V4,5AH, 1*25W, BLUETOOTH, MP3, USB, EVA, TF, муз, світ, шкіра, рожев]]></description>
+            <description_ua><![CDATA[3в1 (каталка-толокар з батьк.ручкою), 2,4G р/к, 1*6V4,5AH, 1*25W, BLUETOOTH, MP3, USB, EVA, TF, муз, світ, шкіра, рожевий]]></description_ua>
+            <param name="Матеріал">
+                <value lang="uk">метал, пластмаса</value>
+                <value lang="ru">метал, пластмаса</value>
+            </param>
+        </item>
         <item id="329927" selling_type="r">
             <name>Квадроцикл M 6274EBLR-4</name>
             <name_ua>Квадроцикл M 6274EBLR-4</name_ua>
@@ -35580,7 +35663,7 @@
             <name>Електрокарт M 6145(A)EBR-5</name>
             <name_ua>Електрокарт M 6145(A)EBR-5</name_ua>
             <categoryId>77</categoryId>
-            <price>4762</price>
+            <price>5186</price>
                 <url>https://metr-plus.com.ua/index.php?section=77&amp;id=338655&amp;lang=uk</url>
             <quantity_in_stock>1</quantity_in_stock>
             <currencyId>UAH</currencyId>
@@ -35638,7 +35721,7 @@
             <name>Електрокарт M 6145(A)EBR-7</name>
             <name_ua>Електрокарт M 6145(A)EBR-7</name_ua>
             <categoryId>77</categoryId>
-            <price>4762</price>
+            <price>5186</price>
                 <url>https://metr-plus.com.ua/index.php?section=77&amp;id=327965&amp;lang=uk</url>
             <quantity_in_stock>1</quantity_in_stock>
             <currencyId>UAH</currencyId>
@@ -35772,7 +35855,7 @@
             <name>Електрокарт M 6145(A)EBR-11</name>
             <name_ua>Електрокарт M 6145(A)EBR-11</name_ua>
             <categoryId>77</categoryId>
-            <price>4762</price>
+            <price>5186</price>
                 <url>https://metr-plus.com.ua/index.php?section=77&amp;id=327961&amp;lang=uk</url>
             <quantity_in_stock>1</quantity_in_stock>
             <currencyId>UAH</currencyId>
@@ -35791,6 +35874,34 @@
             <barcode>6903317796656</barcode>
             <description><![CDATA[р/к2,4G, 2мотори35W, 1акум12V4,5AH, EVA, BLUETOOTH, музика, світло, сірий]]></description>
             <description_ua><![CDATA[р/к2,4G, 2мотори35W, 1акум12V4,5AH, EVA, BLUETOOTH, музика, світло, сірий]]></description_ua>
+            <param name="Матеріал">
+                <value lang="uk">метал, пластмаса</value>
+                <value lang="ru">метал, пластмаса</value>
+            </param>
+        </item>
+        <item id="327966" selling_type="r">
+            <name>Електрокарт M 6145(A)EBR-8</name>
+            <name_ua>Електрокарт M 6145(A)EBR-8</name_ua>
+            <categoryId>77</categoryId>
+            <price>5187</price>
+                <url>https://metr-plus.com.ua/index.php?section=77&amp;id=327966&amp;lang=uk</url>
+            <quantity_in_stock>1</quantity_in_stock>
+            <currencyId>UAH</currencyId>
+            <image>https://metr-plus.com.ua/img/1010052.jpg</image>
+            <image>https://metr-plus.com.ua/img/1027425.jpg</image>
+            <image>https://metr-plus.com.ua/img/1027426.jpg</image>
+            <image>https://metr-plus.com.ua/img/1027427.jpg</image>
+            <image>https://metr-plus.com.ua/img/1027428.jpg</image>
+            <image>https://metr-plus.com.ua/img/1027429.jpg</image>
+            <image>https://metr-plus.com.ua/img/1027430.jpg</image>
+            <image>https://metr-plus.com.ua/img/1027431.jpg</image>
+            <image>https://metr-plus.com.ua/img/1027432.jpg</image>
+                <available>true</available>
+            <vendor>Bambi kart</vendor>
+            <vendorCode>M 6145(A)EBR-8</vendorCode>
+            <barcode>6903317796670</barcode>
+            <description><![CDATA[р/к2,4G, 2мотори35W, 1акум12V4,5AH, EVA, BLUETOOTH, музика, світло, рожевий]]></description>
+            <description_ua><![CDATA[р/к2,4G, 2мотори35W, 1акум12V4,5AH, EVA, BLUETOOTH, музика, світло, розовий]]></description_ua>
             <param name="Матеріал">
                 <value lang="uk">метал, пластмаса</value>
                 <value lang="ru">метал, пластмаса</value>
@@ -35820,7 +35931,7 @@
             <name>Електрокарт M 6145(A)EBR-1</name>
             <name_ua>Електрокарт M 6145(A)EBR-1</name_ua>
             <categoryId>77</categoryId>
-            <price>4762</price>
+            <price>5186</price>
                 <url>https://metr-plus.com.ua/index.php?section=77&amp;id=327959&amp;lang=uk</url>
             <quantity_in_stock>1</quantity_in_stock>
             <currencyId>UAH</currencyId>
@@ -35904,7 +36015,7 @@
             <name>Електрокарт M 6145(A)EBR-6</name>
             <name_ua>Електрокарт M 6145(A)EBR-6</name_ua>
             <categoryId>77</categoryId>
-            <price>4762</price>
+            <price>5186</price>
                 <url>https://metr-plus.com.ua/index.php?section=77&amp;id=327964&amp;lang=uk</url>
             <quantity_in_stock>1</quantity_in_stock>
             <currencyId>UAH</currencyId>
@@ -35932,7 +36043,7 @@
             <name>Електрокарт M 6145(A)EBR-3</name>
             <name_ua>Електрокарт M 6145(A)EBR-3</name_ua>
             <categoryId>77</categoryId>
-            <price>4762</price>
+            <price>5186</price>
                 <url>https://metr-plus.com.ua/index.php?section=77&amp;id=327963&amp;lang=uk</url>
             <quantity_in_stock>1</quantity_in_stock>
             <currencyId>UAH</currencyId>
@@ -37867,33 +37978,6 @@
                 <value lang="ru">метал, пластмаса</value>
             </param>
         </item>
-        <item id="312048" selling_type="r">
-            <name>Квадроцикл M 6123EBLR-3</name>
-            <name_ua>Квадроцикл M 6123EBLR-3</name_ua>
-            <categoryId>347037</categoryId>
-            <price>4386</price>
-                <url>https://metr-plus.com.ua/index.php?section=347037&amp;id=312048&amp;lang=uk</url>
-            <quantity_in_stock>1</quantity_in_stock>
-            <currencyId>UAH</currencyId>
-            <image>https://metr-plus.com.ua/img/968443.jpg</image>
-            <image>https://metr-plus.com.ua/img/970704.jpg</image>
-            <image>https://metr-plus.com.ua/img/970705.jpg</image>
-            <image>https://metr-plus.com.ua/img/970706.jpg</image>
-            <image>https://metr-plus.com.ua/img/970707.jpg</image>
-            <image>https://metr-plus.com.ua/img/970708.jpg</image>
-            <image>https://metr-plus.com.ua/img/970709.jpg</image>
-            <image>https://metr-plus.com.ua/img/970710.jpg</image>
-                <available>true</available>
-            <vendor>Bambi Racer</vendor>
-            <vendorCode>M 6123EBLR-3</vendorCode>
-            <barcode>6903317738212</barcode>
-            <description><![CDATA[3в1 (каталка-толокар с батьк.ручкой), 2,4G р/к, 1*6V4,5AH, 1*25W, BLUETOOTH, MP3, USB, EVA, TF, муз, світ, шкіра, червон]]></description>
-            <description_ua><![CDATA[3в1 (каталка-толокар з батьком.ручкою), 2,4G р/к, 1*6V4,5AH, 1*25W, BLUETOOTH, MP3, USB, EVA, TF, муз, світ, шкіра, червоний]]></description_ua>
-            <param name="Матеріал">
-                <value lang="uk">метал, пластмаса</value>
-                <value lang="ru">метал, пластмаса</value>
-            </param>
-        </item>
         <item id="376503" selling_type="r">
             <name>Квадроцикл M 6375ELR-8</name>
             <name_ua>Квадроцикл M 6375ELR-8</name_ua>
@@ -37968,7 +38052,7 @@
             <name>Квадроцикл M 6123EBLR-4</name>
             <name_ua>Квадроцикл M 6123EBLR-4</name_ua>
             <categoryId>347037</categoryId>
-            <price>4386</price>
+            <price>4581</price>
                 <url>https://metr-plus.com.ua/index.php?section=347037&amp;id=312049&amp;lang=uk</url>
             <quantity_in_stock>1</quantity_in_stock>
             <currencyId>UAH</currencyId>
@@ -38052,33 +38136,6 @@
             <barcode>6903317612659</barcode>
             <description><![CDATA[2мотори*25W, 1акум12V7AH, муз,світло, MP3, USB, EVA, шкіра, сірий]]></description>
             <description_ua><![CDATA[2мотори*25W, 1акум12V7AH, муз,світло, MP3, USB, EVA, шкіра, сірий]]></description_ua>
-            <param name="Матеріал">
-                <value lang="uk">метал, пластмаса</value>
-                <value lang="ru">метал, пластмаса</value>
-            </param>
-        </item>
-        <item id="312050" selling_type="r">
-            <name>Квадроцикл M 6123EBLR-5</name>
-            <name_ua>Квадроцикл M 6123EBLR-5</name_ua>
-            <categoryId>347037</categoryId>
-            <price>4386</price>
-                <url>https://metr-plus.com.ua/index.php?section=347037&amp;id=312050&amp;lang=uk</url>
-            <quantity_in_stock>1</quantity_in_stock>
-            <currencyId>UAH</currencyId>
-            <image>https://metr-plus.com.ua/img/968445.jpg</image>
-            <image>https://metr-plus.com.ua/img/970718.jpg</image>
-            <image>https://metr-plus.com.ua/img/970719.jpg</image>
-            <image>https://metr-plus.com.ua/img/970720.jpg</image>
-            <image>https://metr-plus.com.ua/img/970721.jpg</image>
-            <image>https://metr-plus.com.ua/img/970722.jpg</image>
-            <image>https://metr-plus.com.ua/img/970723.jpg</image>
-            <image>https://metr-plus.com.ua/img/970724.jpg</image>
-                <available>true</available>
-            <vendor>Bambi Racer</vendor>
-            <vendorCode>M 6123EBLR-5</vendorCode>
-            <barcode>6903317738236</barcode>
-            <description><![CDATA[3в1 (каталка-толокар с батьк.ручкой), 2,4G р/к, 1*6V4,5AH, 1*25W, BLUETOOTH, MP3, USB, EVA, TF, муз, світ, шкіра, зелен]]></description>
-            <description_ua><![CDATA[3в1 (каталка-толокар з батьк.ручкою), 2,4G р/к, 1*6V4,5AH, 1*25W, BLUETOOTH, MP3, USB, EVA, TF, муз, світ, шкіра, зелений]]></description_ua>
             <param name="Матеріал">
                 <value lang="uk">метал, пластмаса</value>
                 <value lang="ru">метал, пластмаса</value>
@@ -38185,6 +38242,33 @@
                 <value lang="ru">метал, пластмаса</value>
             </param>
         </item>
+        <item id="312048" selling_type="r">
+            <name>Квадроцикл M 6123EBLR-3</name>
+            <name_ua>Квадроцикл M 6123EBLR-3</name_ua>
+            <categoryId>347037</categoryId>
+            <price>4580</price>
+                <url>https://metr-plus.com.ua/index.php?section=347037&amp;id=312048&amp;lang=uk</url>
+            <quantity_in_stock>1</quantity_in_stock>
+            <currencyId>UAH</currencyId>
+            <image>https://metr-plus.com.ua/img/968443.jpg</image>
+            <image>https://metr-plus.com.ua/img/970704.jpg</image>
+            <image>https://metr-plus.com.ua/img/970705.jpg</image>
+            <image>https://metr-plus.com.ua/img/970706.jpg</image>
+            <image>https://metr-plus.com.ua/img/970707.jpg</image>
+            <image>https://metr-plus.com.ua/img/970708.jpg</image>
+            <image>https://metr-plus.com.ua/img/970709.jpg</image>
+            <image>https://metr-plus.com.ua/img/970710.jpg</image>
+                <available>true</available>
+            <vendor>Bambi Racer</vendor>
+            <vendorCode>M 6123EBLR-3</vendorCode>
+            <barcode>6903317738212</barcode>
+            <description><![CDATA[3в1 (каталка-толокар с батьк.ручкой), 2,4G р/к, 1*6V4,5AH, 1*25W, BLUETOOTH, MP3, USB, EVA, TF, муз, світ, шкіра, червон]]></description>
+            <description_ua><![CDATA[3в1 (каталка-толокар з батьком.ручкою), 2,4G р/к, 1*6V4,5AH, 1*25W, BLUETOOTH, MP3, USB, EVA, TF, муз, світ, шкіра, червоний]]></description_ua>
+            <param name="Матеріал">
+                <value lang="uk">метал, пластмаса</value>
+                <value lang="ru">метал, пластмаса</value>
+            </param>
+        </item>
         <item id="304808" selling_type="r">
             <name>Квадроцикл M 5782EBLR-6</name>
             <name_ua>Квадроцикл M 5782EBLR-6</name_ua>
@@ -38226,6 +38310,33 @@
             <barcode>6903317689866</barcode>
             <description><![CDATA[р/к, 3в1 (каталка-толокар, бат.ручка), 1*6V4AH, 1*35W, муз, світло, шкіра, EVA, MP3,TF, USB, bluetooth, сірий]]></description>
             <description_ua><![CDATA[р/к, 3в1 (каталка-толокар, бат.ручка), 1*6V4AH, 1*35W, муз, світло, шкіра, EVA, MP3, TF, USB, bluetooth, сірий]]></description_ua>
+            <param name="Матеріал">
+                <value lang="uk">метал, пластмаса</value>
+                <value lang="ru">метал, пластмаса</value>
+            </param>
+        </item>
+        <item id="312050" selling_type="r">
+            <name>Квадроцикл M 6123EBLR-5</name>
+            <name_ua>Квадроцикл M 6123EBLR-5</name_ua>
+            <categoryId>347037</categoryId>
+            <price>4580</price>
+                <url>https://metr-plus.com.ua/index.php?section=347037&amp;id=312050&amp;lang=uk</url>
+            <quantity_in_stock>1</quantity_in_stock>
+            <currencyId>UAH</currencyId>
+            <image>https://metr-plus.com.ua/img/968445.jpg</image>
+            <image>https://metr-plus.com.ua/img/970718.jpg</image>
+            <image>https://metr-plus.com.ua/img/970719.jpg</image>
+            <image>https://metr-plus.com.ua/img/970720.jpg</image>
+            <image>https://metr-plus.com.ua/img/970721.jpg</image>
+            <image>https://metr-plus.com.ua/img/970722.jpg</image>
+            <image>https://metr-plus.com.ua/img/970723.jpg</image>
+            <image>https://metr-plus.com.ua/img/970724.jpg</image>
+                <available>true</available>
+            <vendor>Bambi Racer</vendor>
+            <vendorCode>M 6123EBLR-5</vendorCode>
+            <barcode>6903317738236</barcode>
+            <description><![CDATA[3в1 (каталка-толокар с батьк.ручкой), 2,4G р/к, 1*6V4,5AH, 1*25W, BLUETOOTH, MP3, USB, EVA, TF, муз, світ, шкіра, зелен]]></description>
+            <description_ua><![CDATA[3в1 (каталка-толокар з батьк.ручкою), 2,4G р/к, 1*6V4,5AH, 1*25W, BLUETOOTH, MP3, USB, EVA, TF, муз, світ, шкіра, зелений]]></description_ua>
             <param name="Матеріал">
                 <value lang="uk">метал, пластмаса</value>
                 <value lang="ru">метал, пластмаса</value>
@@ -41286,6 +41397,26 @@
                 <value lang="uk">діам.26см</value>
                 <value lang="ru">діам.26см</value>
             </param>
+            <param name="Матеріал">
+                <value lang="uk">метал, пластмаса</value>
+                <value lang="ru">метал, пластмаса</value>
+            </param>
+        </item>
+        <item id="332931" selling_type="r">
+            <name>Плеер M 6268-BLUETOOTH</name>
+            <name_ua>Плеєр M 6268-BLUETOOTH</name_ua>
+            <categoryId>195</categoryId>
+            <price>262</price>
+                <url>https://metr-plus.com.ua/index.php?section=195&amp;id=332931&amp;lang=uk</url>
+            <quantity_in_stock>1</quantity_in_stock>
+            <currencyId>UAH</currencyId>
+            <image>https://metr-plus.com.ua/img/1028559.jpg</image>
+                <available>true</available>
+            <vendor>Без бренду</vendor>
+            <vendorCode>M 6268-BLUETOOTH</vendorCode>
+            <barcode>6903317820559</barcode>
+            <description><![CDATA[для машины M 6268]]></description>
+            <description_ua><![CDATA[для машини M 6268]]></description_ua>
             <param name="Матеріал">
                 <value lang="uk">метал, пластмаса</value>
                 <value lang="ru">метал, пластмаса</value>
@@ -45683,6 +45814,26 @@
                 <value lang="ru">метал, пластмаса</value>
             </param>
         </item>
+        <item id="332278" selling_type="r">
+            <name>Блок управления M 6268-RC RECEIVER</name>
+            <name_ua>Блок керування M 6268-RC RECEIVER</name_ua>
+            <categoryId>195</categoryId>
+            <price>149</price>
+                <url>https://metr-plus.com.ua/index.php?section=195&amp;id=332278&amp;lang=uk</url>
+            <quantity_in_stock>1</quantity_in_stock>
+            <currencyId>UAH</currencyId>
+            <image>https://metr-plus.com.ua/img/1026644.jpg</image>
+                <available>true</available>
+            <vendor>Без бренду</vendor>
+            <vendorCode>M 6268-RC RECEIVER</vendorCode>
+            <barcode>6903317820511</barcode>
+            <description><![CDATA[для машины M 6268, 6V-12V]]></description>
+            <description_ua><![CDATA[для машини M 6268, 6V-12V]]></description_ua>
+            <param name="Матеріал">
+                <value lang="uk">метал, пластмаса</value>
+                <value lang="ru">метал, пластмаса</value>
+            </param>
+        </item>
         <item id="332285" selling_type="r">
             <name>Колесо M 6268-EVA-WHEEL</name>
             <name_ua>Колесо M 6268-EVA-WHEEL</name_ua>
@@ -45818,6 +45969,46 @@
                 <value lang="uk">17см</value>
                 <value lang="ru">17см</value>
             </param>
+            <param name="Матеріал">
+                <value lang="uk">метал, пластмаса</value>
+                <value lang="ru">метал, пластмаса</value>
+            </param>
+        </item>
+        <item id="332921" selling_type="r">
+            <name>Руль M 6268-ST-WHEEL</name>
+            <name_ua>Кермо M 6268-ST-WHEEL</name_ua>
+            <categoryId>195</categoryId>
+            <price>113</price>
+                <url>https://metr-plus.com.ua/index.php?section=195&amp;id=332921&amp;lang=uk</url>
+            <quantity_in_stock>1</quantity_in_stock>
+            <currencyId>UAH</currencyId>
+            <image>https://metr-plus.com.ua/img/1028545.jpg</image>
+                <available>true</available>
+            <vendor>Без бренду</vendor>
+            <vendorCode>M 6268-ST-WHEEL</vendorCode>
+            <barcode>6903317820610</barcode>
+            <description><![CDATA[для машины M 6268]]></description>
+            <description_ua><![CDATA[для машини M 6268]]></description_ua>
+            <param name="Матеріал">
+                <value lang="uk">метал, пластмаса</value>
+                <value lang="ru">метал, пластмаса</value>
+            </param>
+        </item>
+        <item id="332937" selling_type="r">
+            <name>Пульт управления M 6268-RC</name>
+            <name_ua>Пульт керування M 6268-RC</name_ua>
+            <categoryId>195</categoryId>
+            <price>247</price>
+                <url>https://metr-plus.com.ua/index.php?section=195&amp;id=332937&amp;lang=uk</url>
+            <quantity_in_stock>1</quantity_in_stock>
+            <currencyId>UAH</currencyId>
+            <image>https://metr-plus.com.ua/img/1028565.jpg</image>
+                <available>true</available>
+            <vendor>Без бренду</vendor>
+            <vendorCode>M 6268-RC</vendorCode>
+            <barcode>6903317820573</barcode>
+            <description><![CDATA[2,4G для машины M 6268]]></description>
+            <description_ua><![CDATA[2,4G для машини M 6268]]></description_ua>
             <param name="Матеріал">
                 <value lang="uk">метал, пластмаса</value>
                 <value lang="ru">метал, пластмаса</value>
@@ -57519,6 +57710,30 @@
             <barcode>6903317820597</barcode>
             <description><![CDATA[к мотоциклу M 6267, 12V, RPM18000, отверстие под ось 12мм, длина 17см]]></description>
             <description_ua><![CDATA[до мотоциклу M 6267, 12V, RPM18000, отвір під вісь 12мм, довжина 17см]]></description_ua>
+            <param name="Розмір упаковки">
+                <value lang="uk">17см</value>
+                <value lang="ru">17см</value>
+            </param>
+            <param name="Матеріал">
+                <value lang="uk">метал, пластмаса</value>
+                <value lang="ru">метал, пластмаса</value>
+            </param>
+        </item>
+        <item id="332292" selling_type="r">
+            <name>Редуктор в сборе с мотором M 6268-GEAR BOX</name>
+            <name_ua>Редуктор у зборі з мотором M 6268-GEAR BOX</name_ua>
+            <categoryId>195</categoryId>
+            <price>236</price>
+                <url>https://metr-plus.com.ua/index.php?section=195&amp;id=332292&amp;lang=uk</url>
+            <quantity_in_stock>1</quantity_in_stock>
+            <currencyId>UAH</currencyId>
+            <image>https://metr-plus.com.ua/img/1026658.jpg</image>
+                <available>true</available>
+            <vendor>Без бренду</vendor>
+            <vendorCode>M 6268-GEAR BOX</vendorCode>
+            <barcode>6903317820580</barcode>
+            <description><![CDATA[для машины M 6268, 12V, RPM18000, отверстие под ось 12мм, длина 17см]]></description>
+            <description_ua><![CDATA[для машини M 6268, 12V, RPM18000, отвір під вісь 12мм, довжина 17см]]></description_ua>
             <param name="Розмір упаковки">
                 <value lang="uk">17см</value>
                 <value lang="ru">17см</value>
